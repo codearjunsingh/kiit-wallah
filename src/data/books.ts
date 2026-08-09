@@ -247,5 +247,24 @@ export const OFFICIAL_FIRST_YEAR_TEXTBOOKS: PhysicalBook[] = [
       { chapterNumber: 'Module 4', chapterTitle: 'Harmony in Nature and Existence', pageRange: 'pp. 166-215', subtopics: ['Harmony in Nature & 4 Orders of Nature', 'Interconnectedness, Recyclability & Self-Regulation', 'Existence as Co-existence in All-Pervasive Space', 'Human Imbalance, Pollution & Resource Depletion', 'Role of Eco-Friendly Technologies'] },
       { chapterNumber: 'Module 5', chapterTitle: 'Implications on Professional Ethics', pageRange: 'pp. 216-270', subtopics: ['Natural Acceptance of Human Values', 'Definitiveness of Ethical Human Conduct', 'Humanistic Education, Constitution & Universal Order', 'Competence in Professional Ethics & Eco-Friendly Systems', 'Transition Strategy for Individual & Society'] }
     ]
+  },
+  {
+    id: 'book_civil_bhavikatti',
+    title: 'Basic Civil Engineering',
+    author: 'S.S. Bhavikatti',
+    publisher: 'New Age International Publishers',
+    edition: '5th Edition',
+    courseCode: 'CE10001',
+    courseName: 'Basic Civil Engineering',
+    schemeApplies: 'Scheme A (Sem 1) / Scheme B (Sem 2)',
+    coverColor: 'from-amber-800 to-yellow-950',
+    recommendedFor: 'Building Materials, Surveying, Levelling, Foundations, Green Buildings & CAD/BIM',
+    index: [
+      { chapterNumber: 'Module 1', chapterTitle: 'Building Materials', pageRange: 'pp. 1-62', subtopics: ['Bricks & Mortar Characteristics', 'Cement Types & Grade Tests', 'Concrete Properties (Slump, Compressive Strength)', 'Structural Steel, Timber & Eco-Friendly Materials'] },
+      { chapterNumber: 'Module 2', chapterTitle: 'Building Components & Foundations', pageRange: 'pp. 63-125', subtopics: ['Substructure vs Superstructure', 'Shallow Foundations (Spread, Isolated, Mat)', 'Deep Foundations (Pile, Caisson)', 'Beams, Columns, Slabs, Lintels & Arches'] },
+      { chapterNumber: 'Module 3', chapterTitle: 'Surveying and Levelling', pageRange: 'pp. 126-198', subtopics: ['Principles & Classification of Surveying', 'Chain Surveying & Ranging', 'Compass Surveying & Bearing Calculations', 'Dumpy Level, Auto Level & Total Station', 'Contour Interval & Map Interpretation'] },
+      { chapterNumber: 'Module 4', chapterTitle: 'Transportation & Environmental Engineering', pageRange: 'pp. 199-265', subtopics: ['Flexible vs Rigid Pavements', 'Water Supply & Treatment Stages', 'Sewage Treatment & Disposal', 'Rainwater Harvesting & Green Building Ratings'] },
+      { chapterNumber: 'Module 5', chapterTitle: 'Geotechnical & Modern Construction Tools', pageRange: 'pp. 266-320', subtopics: ['Soil Bearing Capacity & Index Properties', 'Applications of GIS & Remote Sensing', 'Computer Aided Design (CAD) & Building Information Modeling (BIM)', 'Safety & Project Management Fundamentals'] }
+    ]
   }
 ];

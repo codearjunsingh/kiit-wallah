@@ -378,5 +378,30 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
       { id: 'kn_uhv3', label: '9 Universal Values in Relationships & Undivided Society', category: 'Social Harmony' },
       { id: 'kn_uhv4', label: '4 Orders of Nature & Eco-Friendly Production Systems', category: 'Professional Ethics' }
     ]
+  },
+
+  // 14. BASIC CIVIL ENGINEERING (CE10001)
+  {
+    subjectCode: 'CE10001',
+    subjectName: 'Basic Civil Engineering',
+    chapterId: 'ce_ch1',
+    chapterTitle: 'Module 1 & 2: Building Materials, Substructure & Foundations',
+    class6to12Prerequisites: [
+      { id: 'req_ce1', label: 'Class 6-7 Types of Rocks, Minerals & Soil Erosion', classLevel: 'Class 6-7' },
+      { id: 'req_ce2', label: 'Class 8 Force, Pressure (P = F/A) & Stress Fundamentals', classLevel: 'Class 8' },
+      { id: 'req_ce3', label: 'Class 9-10 Geometry, Triangulation & Area Formulas', classLevel: 'Class 9-10' },
+      { id: 'req_ce4', label: 'Class 11 Vectors & Equilibrium of Forces (∑F = 0)', classLevel: 'Class 11' }
+    ],
+    suggestions: [
+      'Learn the difference between Shallow Foundations (Isolated/Spread/Mat) and Deep Foundations (Piles).',
+      'Understand the principles of Surveying: Working from Whole to Part and Locating points by 2 measurements.',
+      'Refer to S.S. Bhavikatti Textbook Chapter 1-3 for university exam diagrams.'
+    ],
+    newKnowledgeTopics: [
+      { id: 'kn_ce1', label: 'Building Materials (Concrete, Cement Grades & Compressive Strength)', category: 'Materials' },
+      { id: 'kn_ce2', label: 'Surveying & Levelling (Dumpy Level, Auto Level, Total Station & Contours)', category: 'Surveying' },
+      { id: 'kn_ce3', label: 'Green Buildings, Sewage Treatment & Rainwater Harvesting', category: 'Environmental Engg' },
+      { id: 'kn_ce4', label: 'CAD & Building Information Modeling (BIM)', category: 'Modern Tools' }
+    ]
   }
 ];

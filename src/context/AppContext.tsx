@@ -59,7 +59,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   });
 
   const [engineeringElective, setEngineeringElectiveState] = useState<string>(() => {
-    return localStorage.getItem('kiit_eng_elective') || 'EE10005';
+    return localStorage.getItem('kiit_eng_elective') || 'CE10001';
   });
 
   const [scienceElective, setScienceElectiveState] = useState<string>(() => {

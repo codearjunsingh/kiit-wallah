@@ -734,8 +734,14 @@ export const UPPER_SEMESTER_COURSES: Subject[] = [
 ];
 
 export const ENGINEERING_ELECTIVES = [
+  { code: 'CE10001', name: 'Basic Civil Engineering', textbook: 'Basic Civil Engineering by S.S. Bhavikatti (New Age International) / S.A. Dhale', chapters: [
+    { id: 'ce_ch1', title: 'Module 1: Building Materials (Bricks, Cement, Mortar, Concrete, Steel, Timber & Eco-Friendly Materials)', module: 'Module 1', difficulty: 'Easy' as const },
+    { id: 'ce_ch2', title: 'Module 2: Building Components & Foundations (Substructure, Shallow/Deep Foundations, Beams, Columns, Slabs & Lintels)', module: 'Module 2', difficulty: 'Medium' as const },
+    { id: 'ce_ch3', title: 'Module 3: Surveying & Levelling (Chain & Compass Surveying, Dumpy/Auto Level, Total Station & Contours)', module: 'Module 3', difficulty: 'Medium' as const },
+    { id: 'ce_ch4', title: 'Module 4: Transportation, Environmental & Water Resources (Highways, Water Supply, Sewage Treatment & Green Buildings)', module: 'Module 4', difficulty: 'Easy' as const },
+    { id: 'ce_ch5', title: 'Module 5: Geotechnical Engineering & Modern Tools (Soil Bearing Capacity, GIS, Remote Sensing & CAD/BIM in Civil Engg)', module: 'Module 5', difficulty: 'Medium' as const },
+  ] },
   { code: 'EE10005', name: 'Instrumentation & Automation', textbook: 'Electrical & Electronic Measurements by R.K. Rajput', chapters: [{ id: 'ee10005_1', title: 'Sensors, Transducers & PLC Automation', module: 'Module 1', difficulty: 'Medium' as const }] },
-  { code: 'CE10001', name: 'Basic Civil Engineering', textbook: 'Basics of Civil Engineering by S.A. Dhale', chapters: [{ id: 'ce10001_1', title: 'Building Materials, Surveying & Foundations', module: 'Module 1', difficulty: 'Easy' as const }] },
   { code: 'EC10007', name: 'Biosensors and Instrumentation', textbook: 'Handbook of Biomedical Instrumentation by R.S. Khandpur', chapters: [{ id: 'ec10007_1', title: 'Biomedical Sensors, ECG & Medical Imaging', module: 'Module 1', difficulty: 'Medium' as const }] },
   { code: 'ME10003', name: 'Basic Mechanical Engineering', textbook: 'Basic Mechanical Engineering by Sadhu Singh', chapters: [{ id: 'me10003_1', title: 'Thermodynamics, Robotics & Manufacturing', module: 'Module 1', difficulty: 'Medium' as const }] },
 ];

@@ -266,5 +266,42 @@ export const MASTER_TEACHER_TOPICS: TeacherTopic[] = [
       college: 'Master the 9 Universal Values in Relationships: Trust (intention vs competence), Respect, Affection, Care, Guidance, Reverence, Glory, Gratitude, and Love.',
       examRevision: '⚡ Exam Summary: Priorities = 1. Right Understanding -> 2. Relationship -> 3. Physical Facility. Health = Sanyam + Swasthya.'
     }
+  },
+  {
+    id: 'tp_civil_1',
+    domain: 'Civil',
+    title: 'Building Materials, Surveying & Foundations (Basic Civil)',
+    difficulty: 2,
+    yourLevel: 3,
+    timeRequired: '1.5 Hours',
+    whatIsIt: 'Fundamental concepts of construction materials (concrete, bricks, steel), structural foundations, and surveying techniques (chain, compass, total station).',
+    whyDoINeedIt: 'Selected Engineering Elective (CE10001) for KIIT B.Tech 1st Year, carrying 2-3 credits for SGPA.',
+    whereUsed: 'Smart city infrastructure, building design, BIM 3D modeling, environmental engineering.',
+    repairPath: ['Basic Physics (Stress & Force)', 'Basic Geometry & Angles'],
+    prerequisites: [],
+    bestYouTube: [
+      { level: 'Beginner', teacherName: 'NPTEL Civil Engineering / Gate Smashers', url: 'https://www.youtube.com/results?search_query=basic+civil+engineering+ce10001+btech' },
+      { level: 'Exam Focus', teacherName: 'Civil Engineering Academy', url: 'https://www.youtube.com/results?search_query=basic+civil+engineering+bhavikatti' }
+    ],
+    bestBook: {
+      bookTitle: 'Basic Civil Engineering',
+      author: 'S.S. Bhavikatti (New Age International)',
+      pageRange: 'Pages 1 - 125 (Modules 1 & 2)',
+      rating: 5,
+      badge: 'Best for University'
+    },
+    practiceAndPyqs: {
+      easy: 15,
+      medium: 15,
+      hard: 5,
+      pyqSummary: '4 Theory & numerical questions in KIIT Mid-Sem & End-Sem'
+    },
+    teachMe: {
+      knowNothing: '💡 Think of civil engineering as building human shelters! Foundations support weight, beams carry bending loads, and columns carry compression.',
+      class10: 'Surveying principle: Always work from "Whole to Part" to prevent accumulation of measurement errors.',
+      class12: 'Concrete strength depends on Water-Cement Ratio. Lower water-cement ratio = higher compressive strength (e.g. M20, M25 grade).',
+      college: 'Differentiate Shallow Foundations (Isolated, Strip, Mat for good soil) vs Deep Foundations (Piles, Caissons for soft soil/clay).',
+      examRevision: '⚡ Quick Exam Formula: Bearing Capacity of Soil, Reduced Level (RL) = Height of Instrument (HI) - Foresight (FS).'
+    }
   }
 ];
