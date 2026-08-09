@@ -86,8 +86,8 @@ export const SCHEME_A_SEM1_COURSES: Subject[] = [
     referenceBook: 'Basic Electrical Engineering by D.C. Kulshreshtha (McGraw Hill)',
     youtubeSearchQuery: 'Basic Electrical Engineering EE10002 KIIT',
     chapters: [
-      { id: 'ee1_ch1', title: 'Module 1: D.C. Circuits & Network Theorems (KVL, KCL, Nodal/Mesh, Source Transformation, Voltage/Current Dividers, Superposition, Thevenin, Norton IN=ETH/RTH & Max Power Transfer)', module: 'Module 1', difficulty: 'Medium' },
-      { id: 'ee1_ch2', title: 'Module 2: Single-Phase A.C. Circuits (Series RL, Series RC Z=√(R²+Xc²) with I leading V by φ=tan⁻¹(Xc/R), Series RLC, Complex Impedance Z=R+jX, Power Factor & Resonance)', module: 'Module 2', difficulty: 'Hard' },
+      { id: 'ee1_ch1', title: 'Module 1: D.C. Circuits & Network Theorems (KCL, KVL, Mesh/Nodal Analysis, Star-Delta Δ-Y Transformations, Source Conversion, Superposition, Thevenin ETH/RTH, Norton IN=ETH/RTH & Max Power Transfer)', module: 'Module 1', difficulty: 'Medium' },
+      { id: 'ee1_ch2', title: 'Module 2: Single-Phase A.C. Fundamentals & Phasor Algebra (RMS Vm/√2, Average 2Vm/π, Form Factor 1.11, Phasors a+jb=Z∠θ with Operator j=√-1, Pure R/L/C, Series RL, RC Z=√(R²+Xc²), RLC & Resonance)', module: 'Module 2', difficulty: 'Hard' },
       { id: 'ee1_ch3', title: 'Module 3: Complex Power & Three-Phase Circuits (Active P=VIcosθ, Reactive Q=VIsinθ, Complex S=VI*, Star Y VL=√3Vph vs Delta Δ IL=√3Iph)', module: 'Module 3', difficulty: 'Hard' },
       { id: 'ee1_ch4', title: 'Module 4: Magnetic Circuits & Induction (m.m.f=NI, Reluctance S=l/aμμ0, Air Gap, B-H Curve, Hysteresis Loop & Electric Comparison)', module: 'Module 4', difficulty: 'Medium' },
       { id: 'ee1_ch5', title: 'Module 5: Transformers, Electrical Machines & Safety (Single-Phase Transformer EMF Eq, 3-Phase Induction Motor RMF/Slip & ELCB/MCB/Earthing)', module: 'Module 5', difficulty: 'Easy' },

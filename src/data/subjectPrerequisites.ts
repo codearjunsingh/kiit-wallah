@@ -101,12 +101,15 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
       { id: 'req_ee1_4', label: 'Class 12 Kirchhoff Current & Voltage Laws (KCL & KVL)', classLevel: 'Class 12' }
     ],
     suggestions: [
-      'Assign loop currents clockwise and write mesh equations systematically.',
-      'Remember: Thevenin voltage is open-circuit voltage; Norton current is short-circuit current.'
+      'Assign loop currents clockwise for Mesh Analysis and apply KCL at non-reference nodes for Nodal Analysis.',
+      'Remember Star-to-Delta (R_AB = R_A + R_B + R_A*R_B/R_C) and Delta-to-Star (R_A = R_AB*R_CA / sum).',
+      'For Superposition: deactivate voltage sources by short-circuiting and current sources by open-circuiting.',
+      'Remember: Thevenin voltage (E_Th) is open-circuit voltage; Norton current (I_N = E_Th / R_Th) is short-circuit current.'
     ],
     newKnowledgeTopics: [
-      { id: 'kn_ee1_1', label: 'Nodal Analysis Matrix Solving', category: 'Circuit Theory' },
-      { id: 'kn_ee1_2', label: 'Thevenin & Norton Equivalent Circuits', category: 'Network Theorems' },
+      { id: 'kn_ee1_1', label: 'Nodal Analysis & Mesh Current Equations', category: 'Circuit Theory' },
+      { id: 'kn_ee1_star_delta', label: 'Star-Delta (Y-Δ) Resistance Transformations', category: 'Network Reduction' },
+      { id: 'kn_ee1_2', label: 'Superposition, Thevenin & Norton Equivalent Circuits', category: 'Network Theorems' },
       { id: 'kn_ee1_3', label: 'Maximum Power Transfer Theorem (R_L = R_th)', category: 'Power Analysis' }
     ]
   },
