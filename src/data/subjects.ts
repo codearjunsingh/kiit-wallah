@@ -94,22 +94,24 @@ export const SCHEME_A_SEM1_COURSES: Subject[] = [
     ]
   },
   {
-    code: 'EE10005',
-    name: 'Engineering Elective (Instrumentation & Automation)',
+    code: 'CE10001',
+    name: 'Basic Civil Engineering',
     scheme: 'Scheme A',
     semester: 1,
     category: 'ES',
     type: 'Theory',
     ltpc: { l: 2, t: 0, p: 0, total: 2, credits: 2 },
-    prerequisites: 'Basic Physics & Measurement units',
-    textbook: 'Electrical & Electronic Measurements and Instruments by R.K. Rajput',
-    youtubeSearchQuery: 'Instrumentation and Automation EE10005',
+    prerequisites: 'Class 6-12 Physics & Geometry',
+    textbook: 'Basic Civil Engineering by S.S. Bhavikatti (New Age International) / S.A. Dhale',
+    youtubeSearchQuery: 'Basic Civil Engineering CE10001 KIIT',
     isElective: true,
     electiveCategory: 'Engineering',
     chapters: [
-      { id: 'eng_elec_1', title: 'Analog & Digital Instruments: Voltmeter, Multimeter, Oscilloscope', module: 'Module 1', difficulty: 'Easy' },
-      { id: 'eng_elec_2', title: 'Sensors & Transducers: Thermocouples, RTD, Ultrasonic & Optical', module: 'Module 2', difficulty: 'Medium' },
-      { id: 'eng_elec_3', title: 'PLC Automation: Programmable Controllers & Sensor Interfacing', module: 'Module 3', difficulty: 'Hard' },
+      { id: 'ce_ch1', title: 'Module 1: Building Materials (Bricks, Cement, Mortar, Concrete, Steel, Timber & Eco-Friendly Materials)', module: 'Module 1', difficulty: 'Easy' },
+      { id: 'ce_ch2', title: 'Module 2: Building Components & Foundations (Substructure, Shallow/Deep Foundations, Beams, Columns, Slabs & Lintels)', module: 'Module 2', difficulty: 'Medium' },
+      { id: 'ce_ch3', title: 'Module 3: Surveying & Levelling (Chain & Compass Surveying, Dumpy/Auto Level, Total Station & Contours)', module: 'Module 3', difficulty: 'Medium' },
+      { id: 'ce_ch4', title: 'Module 4: Transportation, Environmental & Water Resources (Highways, Water Supply, Sewage Treatment & Green Buildings)', module: 'Module 4', difficulty: 'Easy' },
+      { id: 'ce_ch5', title: 'Module 5: Geotechnical Engineering & Modern Tools (Soil Bearing Capacity, GIS, Remote Sensing & CAD/BIM in Civil Engg)', module: 'Module 5', difficulty: 'Medium' },
     ]
   },
   {
