@@ -121,3 +121,136 @@ export const YOUTUBE_CHANNELS: ChannelInfo[] = [
     topicsCovered: ['Python Fundamentals', 'Java & Web', 'Database Basics']
   }
 ];
+
+export interface KIITPlaylist {
+  subject: string;
+  code: string;
+  title: string;
+  creator: string;
+  url: string;
+  category: string;
+}
+
+export const KIIT_1ST_SEM_PLAYLISTS: KIITPlaylist[] = [
+  {
+    subject: 'C Programming & Lab',
+    code: 'CS10001',
+    title: 'C Programming Complete Lecture Series',
+    creator: 'Bindu Agarwalla (KIIT Faculty)',
+    url: 'https://www.youtube.com/playlist?list=PLdaj4mrS1BKBKic8N5CcipttgvfHiX_vg',
+    category: 'C Programming'
+  },
+  {
+    subject: 'C Programming & Lab',
+    code: 'CS10001',
+    title: 'C Language One-Shot Masterclass',
+    creator: 'Apna College',
+    url: 'https://www.youtube.com/watch?v=irqbmMNs2Bo&t=29815s',
+    category: 'C Programming'
+  },
+  {
+    subject: 'C Programming & Lab',
+    code: 'CS10001',
+    title: 'C Language Full Course for Beginners',
+    creator: 'CodeWithHarry',
+    url: 'https://www.youtube.com/watch?v=ZSPZob_1TOk&t=322s',
+    category: 'C Programming'
+  },
+  {
+    subject: 'Engineering Drawing & Graphics',
+    code: 'ME10001',
+    title: 'Engineering Drawing & Graphics Full Series',
+    creator: "Tikle's Academy",
+    url: 'https://www.youtube.com/watch?v=j5nwO-JwVv4&list=PLDN15nk5uLiD3MEUiqsYPnZOHcVu7um6_',
+    category: 'Engineering Graphics'
+  },
+  {
+    subject: 'Engineering Drawing & Graphics',
+    code: 'ME10001',
+    title: 'Engineering Graphics Pathshala',
+    creator: 'Engineers ki Pathshala by Umesh Dhande',
+    url: 'https://www.youtube.com/watch?v=uojN7SOHPBw&list=PL9RcWoqXmzaJT-fliqTSwUjWU4zCX_H2A',
+    category: 'Engineering Graphics'
+  },
+  {
+    subject: 'Engineering Drawing & Graphics',
+    code: 'ME10001',
+    title: 'Engineering Drawing Online',
+    creator: 'Education Point Online',
+    url: 'https://www.youtube.com/watch?v=s4P7rQnaSIY&list=PLg2LVpcRrOF4Lc4jNrsUDFmUUrUosgQsH',
+    category: 'Engineering Graphics'
+  },
+  {
+    subject: 'Differential Equations & Linear Algebra',
+    code: 'MA11009',
+    title: 'Engineering Mathematics (DE & Linear Algebra)',
+    creator: 'Dr. Gajendra Purohit',
+    url: 'https://www.youtube.com/watch?v=bjJZKTrCBNw&list=PLU6SqdYcYsfIuZVt20v-eNZBfFLENrM1F',
+    category: 'Mathematics'
+  },
+  {
+    subject: 'Differential Equations & Linear Algebra',
+    code: 'MA11009',
+    title: 'Differential Equations & Linear Algebra Lectures',
+    creator: "Tikle's Academy",
+    url: 'https://www.youtube.com/watch?v=wAAAOeEkwHo&list=PLNKD1qB9pptvUxOO7rpOc6Jf5xvdiQe0g',
+    category: 'Mathematics'
+  },
+  {
+    subject: 'Differential Equations & Linear Algebra',
+    code: 'MA11009',
+    title: 'Engineering Mathematics 1 & 2',
+    creator: 'Saurabh Dahivadkar',
+    url: 'https://www.youtube.com/watch?v=K-gs_ZHRbl8&list=PLKS7ZMKnbPrQukeSraYiel-cNtwscFtlQ',
+    category: 'Mathematics'
+  },
+  {
+    subject: 'Engineering Physics',
+    code: 'PH10005',
+    title: 'Engineering Physics Complete Playlist',
+    creator: 'Fadu Engineer',
+    url: 'https://www.youtube.com/watch?v=mDh7KWFBPXQ&list=PLnU_6InKwomFPUn1k5np6NtnoU38TW2PT',
+    category: 'Physics'
+  },
+  {
+    subject: 'Engineering Physics',
+    code: 'PH10005',
+    title: 'Engineering Physics Essentials',
+    creator: 'RGS Classes Engineering Essential',
+    url: 'https://www.youtube.com/watch?v=2Eqe7jPv-Bw&list=PLTYLC3XcJGZ5D3ohTYfOIR39L-H69f9Ca',
+    category: 'Physics'
+  },
+  {
+    subject: 'Environmental Science',
+    code: 'CH10009',
+    title: 'Environmental Science (EVS) Video Series',
+    creator: 'Neha Green Planet',
+    url: 'https://www.youtube.com/watch?v=zuSFs85kuJs&list=PLIC0i9IRboHb19v2dF0yuenG7xDOGJLeP',
+    category: 'Environmental Science'
+  },
+  {
+    subject: 'Environmental Science',
+    code: 'CH10009',
+    title: 'EVS Engineering Course',
+    creator: 'Study Circle 2.0',
+    url: 'https://www.youtube.com/watch?v=TCRSiosYHl0&list=PLhc1EpSGc3oNHOEtC_gDeazKbyOrF-wkP',
+    category: 'Environmental Science'
+  },
+  {
+    subject: 'Optimization Techniques',
+    code: 'MA10013',
+    title: 'Optimization Techniques & Simplex Method',
+    creator: 'Dr. Gajendra Purohit',
+    url: 'https://www.youtube.com/watch?v=knZrhVkZ71Q&list=PLU6SqdYcYsfLewoQPYjgg7SMBLjSV704v',
+    category: 'Mathematics'
+  },
+  {
+    subject: 'Bio Medical Engineering',
+    code: 'EC10007',
+    title: 'Biomedical Engineering & Sensors',
+    creator: 'Electronics Desk',
+    url: 'https://www.youtube.com/watch?v=KqrAjfqRptI&list=PLL_6qtCTrqLmRjr9GP3d_mn6Zu5iMgfV_',
+    category: 'Electives'
+  }
+];
+
