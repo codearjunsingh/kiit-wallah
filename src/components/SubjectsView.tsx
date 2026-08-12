@@ -39,7 +39,8 @@ export const SubjectsView: React.FC = () => {
     gerElective,
     setGerElective,
     checkedSyllabus,
-    toggleSyllabusTopic
+    toggleSyllabusTopic,
+    setActiveView
   } = useApp();
 
   const [activeSemester, setActiveSemester] = useState<1 | 2>(1);
@@ -106,12 +107,15 @@ export const SubjectsView: React.FC = () => {
             </p>
           </div>
 
-          {/* Action Tabs & NotebookLM PYQ Teaser Badge */}
+          {/* Action Tabs & NotebookLM PYQ Vault Button */}
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
-            <div className="px-3.5 py-2 rounded-2xl bg-amber-400/20 backdrop-blur-md border border-amber-400/30 text-amber-200 font-extrabold text-xs flex items-center justify-center space-x-2">
-              <BrainCircuit className="w-4 h-4 text-amber-300" />
-              <span>NotebookLM PYQs (Year/Sem Wise) Coming Soon</span>
-            </div>
+            <button
+              onClick={() => setActiveView('notebookLmVault')}
+              className="px-3.5 py-2 rounded-2xl bg-amber-400 text-slate-950 font-black text-xs flex items-center justify-center space-x-2 shadow-lg hover:bg-amber-300 transition-all cursor-pointer"
+            >
+              <BrainCircuit className="w-4 h-4 text-slate-950 animate-pulse" />
+              <span>🔥 Open NotebookLM PYQ Vault</span>
+            </button>
 
             <div className="flex items-center space-x-1.5 bg-white/10 backdrop-blur-md p-1.5 rounded-2xl border border-white/10">
               <button

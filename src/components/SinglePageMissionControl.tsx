@@ -22,10 +22,16 @@ import {
   Youtube
 } from 'lucide-react';
 
+const getTodayDayName = (): string => {
+  const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  return days[new Date().getDay()];
+};
+
 export const SinglePageMissionControl: React.FC = () => {
   const { scheme, checkedSyllabus, toggleSyllabusTopic, foundationStreak, setActiveView, checkedGate } = useApp();
   const [selectedSem, setSelectedSem] = useState<number>(1);
-  const [selectedDay, setSelectedDay] = useState<string>('Monday');
+  const todayDayName = getTodayDayName();
+  const [selectedDay, setSelectedDay] = useState<string>(todayDayName);
 
   // Dynamic Exam Target Dates matching official KIIT Academic Calendar (Oct 07 & Dec 01, 2026)
   const today = new Date();
@@ -297,19 +303,33 @@ export const SinglePageMissionControl: React.FC = () => {
 
           {/* DAY SHIFTER TABS */}
           <div className="flex items-center space-x-1 overflow-x-auto pb-1 scrollbar-none">
-            {['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'].map(d => (
-              <button
-                key={d}
-                onClick={() => setSelectedDay(d)}
-                className={`px-3 py-1 rounded-xl text-xs font-bold transition-all ${
-                  selectedDay === d
-                    ? 'bg-emerald-500 text-slate-950 font-black shadow-xs'
-                    : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900'
-                }`}
-              >
-                {d}
-              </button>
-            ))}
+            {['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map(d => {
+              const isToday = d === todayDayName;
+              return (
+                <button
+                  key={d}
+                  onClick={() => setSelectedDay(d)}
+                  className={`px-3 py-1 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${
+                    selectedDay === d
+                      ? 'bg-emerald-500 text-slate-950 font-black shadow-xs'
+                      : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                  }`}
+                >
+                  <span>{d}</span>
+                  {isToday && (
+                    <span
+                      className={`text-[9px] px-1.5 py-0.5 rounded-md font-black uppercase tracking-wider ${
+                        selectedDay === d
+                          ? 'bg-slate-950/20 text-slate-950'
+                          : 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400'
+                      }`}
+                    >
+                      Today
+                    </span>
+                  )}
+                </button>
+              );
+            })}
           </div>
         </div>
 

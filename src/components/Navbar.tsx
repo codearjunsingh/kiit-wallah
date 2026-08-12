@@ -45,6 +45,7 @@ export const Navbar: React.FC = () => {
   const primaryModules = [
     { id: 'dashboard', label: '🏠 KIIT Dashboard' },
     { id: 'subjects', label: '📚 4-Year Curricula' },
+    { id: 'notebookLmVault', label: '🔥 PYQ Vault (NotebookLM)' },
     { id: 'gateHq', label: '🎓 GATE CS Tracker' },
     { id: 'foundationZero', label: '🎓 Zero-to-Hero (6-12)' },
     { id: 'coding', label: '💻 Coding HQ' },

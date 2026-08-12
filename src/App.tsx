@@ -27,6 +27,7 @@ const CuriosityEngineView = lazy(() => import('./components/CuriosityEngineView'
 const LearnUniversalView = lazy(() => import('./components/LearnUniversalView').then(m => ({ default: m.LearnUniversalView })));
 const MonthlyCalendar = lazy(() => import('./components/MonthlyCalendar').then(m => ({ default: m.MonthlyCalendar })));
 const SgpaCalculatorView = lazy(() => import('./components/SgpaCalculatorView').then(m => ({ default: m.SgpaCalculatorView })));
+const NotebookLmVaultView = lazy(() => import('./components/NotebookLmVaultView').then(m => ({ default: m.NotebookLmVaultView })));
 
 const LoadingFallback: React.FC = () => (
   <div className="flex items-center justify-center min-h-[60vh]">
@@ -45,6 +46,7 @@ const MainContent: React.FC = () => {
       <Suspense fallback={<LoadingFallback />}>
         {activeView === 'dashboard' && <SinglePageMissionControl />}
         {activeView === 'subjects' && <SubjectsView />}
+        {activeView === 'notebookLmVault' && <NotebookLmVaultView />}
         {activeView === 'gateHq' && <GateHqView />}
         {activeView === 'foundationZero' && <FoundationZeroView />}
         {activeView === 'prereqInspector' && <SubjectPrerequisiteInspector />}
