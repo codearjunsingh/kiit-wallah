@@ -53,17 +53,9 @@ export const Navbar: React.FC = () => {
 
   const secondaryModules = [
     { id: 'sgpaCalculator', label: '🧮 SGPA & Target Calculator', icon: Calculator },
-    { id: 'knowledgeGraph', label: '🌌 Master Knowledge Graph', icon: Network },
     { id: 'cds', label: '🛡️ UPSC CDS II Target', icon: Shield },
-    { id: 'goalEngine', label: '🎯 AI Goal Engine', icon: Target },
-    { id: 'timeline', label: '⏳ 20-Year Life Timeline', icon: Calendar },
     { id: 'skills', label: '💡 Skills & Beyond Syllabus', icon: Sparkles },
     { id: 'prereqInspector', label: '🔍 Prerequisite Inspector', icon: SearchIcon },
-    { id: 'decisionJournal', label: '📖 Decision Journal', icon: BookOpen },
-    { id: 'experiments', label: '🧪 Learning Experiments', icon: FlaskConical },
-    { id: 'universalLibrary', label: '🧬 Universal Library', icon: Library },
-    { id: 'lifeHealth', label: '📊 Life & Health Dashboard', icon: Activity },
-    { id: 'faq', label: '❓ FAQ & Academic Rules', icon: HelpCircle },
     { id: 'settings', label: '⚙️ Settings & Backup', icon: SettingsIcon },
   ];
 

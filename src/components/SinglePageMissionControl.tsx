@@ -19,7 +19,8 @@ import {
   Flame,
   GraduationCap,
   ArrowRight,
-  Youtube
+  Youtube,
+  Sparkles
 } from 'lucide-react';
 
 const getTodayDayName = (): string => {
@@ -138,6 +139,32 @@ export const SinglePageMissionControl: React.FC = () => {
           </div>
           <div className="w-full bg-slate-800 h-3 rounded-full overflow-hidden p-0.5 border border-slate-700">
             <div className="bg-emerald-500 h-full rounded-full transition-all" style={{ width: `${semProgressPct}%` }} />
+          </div>
+        </div>
+
+        {/* AIML SPECIALIZATION & DSA MILESTONE INTENT BANNER */}
+        <div className="p-4 rounded-2xl bg-indigo-950/60 border border-indigo-500/40 text-xs space-y-2">
+          <div className="flex items-center space-x-2 font-bold text-indigo-300">
+            <Sparkles className="w-4 h-4 text-amber-400 shrink-0" />
+            <span className="uppercase tracking-wider font-extrabold text-[11px] text-amber-300">Key Milestone & Specialization Intent Target</span>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-slate-200 font-semibold text-xs leading-relaxed">
+            <div className="flex items-start space-x-1.5">
+              <span className="text-emerald-400 font-bold">•</span>
+              <span><strong>Data Structures, Algorithms & AI/ML Specialization</strong></span>
+            </div>
+            <div className="flex items-start space-x-1.5">
+              <span className="text-emerald-400 font-bold">•</span>
+              <span>Complete C++ OOPs, STL, and 200+ LeetCode DSA Problems</span>
+            </div>
+            <div className="flex items-start space-x-1.5">
+              <span className="text-emerald-400 font-bold">•</span>
+              <span>First AI/ML Projects (PyTorch, Computer Vision, Transformers)</span>
+            </div>
+            <div className="flex items-start space-x-1.5">
+              <span className="text-emerald-400 font-bold">•</span>
+              <span>Summer Research Internship & Open Source GitHub Contributions</span>
+            </div>
           </div>
         </div>
       </div>
