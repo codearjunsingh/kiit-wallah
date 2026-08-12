@@ -20,5 +20,5 @@
 ## 🛠️ Tech Stack & Deployment
 
 - **Frontend**: React 18, TypeScript, Vite, TailwindCSS
-- **Production URL**: [https://okarjunsingh.vercel.app](https://okarjunsingh.vercel.app)
+- **Production URL**: [https://kiit-wallah.vercel.app](https://kiit-wallah.vercel.app)
 - **GitHub Repository**: [https://github.com/codearjunsingh/study-os](https://github.com/codearjunsingh/study-os)
