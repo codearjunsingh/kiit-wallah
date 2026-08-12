@@ -1,0 +1,23 @@
+{
+  "name": "KIIT Wallah | StudyOS",
+  "short_name": "KIIT Wallah",
+  "description": "Personal AI Academic Operating System & Life Control Center built for Arjun Singh (KIIT B.Tech CSE-AIML)",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "48x48 96x96",
+      "type": "image/svg+xml"
+    }
+  ]
+}
