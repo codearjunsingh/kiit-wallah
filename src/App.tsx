@@ -1,6 +1,8 @@
 import React, { Suspense, lazy } from 'react';
 import { AppProvider, useApp } from './context/AppContext';
 import { Navbar } from './components/Navbar';
+import { SpeedInsights } from '@vercel/speed-insights/react';
+import { Analytics } from '@vercel/analytics/react';
 
 // Dynamic lazy imports for view components
 const SinglePageMissionControl = lazy(() => import('./components/SinglePageMissionControl').then(m => ({ default: m.SinglePageMissionControl })));
@@ -80,6 +82,8 @@ export function App() {
       <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans antialiased transition-colors duration-200">
         <Navbar />
         <MainContent />
+        <SpeedInsights />
+        <Analytics />
       </div>
     </AppProvider>
   );
