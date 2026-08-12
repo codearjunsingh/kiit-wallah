@@ -24,7 +24,8 @@ import {
   AlertCircle,
   HelpCircle,
   FolderOpen,
-  ArrowRight
+  ArrowRight,
+  ExternalLink
 } from 'lucide-react';
 
 export const NotebookLmVaultView: React.FC = () => {
@@ -138,6 +139,35 @@ export const NotebookLmVaultView: React.FC = () => {
           </div>
         </div>
       </div>
+
+      {/* K-PREP EXTERNAL RESOURCE PORTAL CARD */}
+      <a
+        href="https://www.kprep.in/userboard"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="p-5 rounded-3xl bg-gradient-to-r from-purple-900/60 via-indigo-900/60 to-slate-900 border border-purple-500/30 text-white shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4 group hover:border-purple-400 transition-all"
+      >
+        <div className="flex items-center space-x-3">
+          <div className="p-3 rounded-2xl bg-purple-500/20 text-purple-300 border border-purple-500/30 shrink-0">
+            <BookOpen className="w-6 h-6" />
+          </div>
+          <div>
+            <div className="flex items-center space-x-2">
+              <span className="text-[10px] font-black uppercase text-purple-300 tracking-wider">External Official Resource</span>
+              <span className="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold">kprep.in/userboard</span>
+            </div>
+            <h3 className="text-base font-extrabold text-white mt-0.5 flex items-center gap-1.5">
+              <span>Access K-Prep Notes, PYQ Solutions & Smart Tools</span>
+              <ExternalLink className="w-4 h-4 text-purple-400 group-hover:translate-x-0.5 transition-transform shrink-0" />
+            </h3>
+            <p className="text-xs text-purple-200/80">Complement your AI NotebookLM vault with official KIIT notes, faculty contacts, and PYQ solutions.</p>
+          </div>
+        </div>
+        <div className="shrink-0 flex items-center space-x-2 bg-purple-500/20 px-4 py-2 rounded-2xl border border-purple-500/30 text-xs font-bold text-purple-200">
+          <span>Open K-Prep Portal</span>
+          <ArrowRight className="w-4 h-4 text-purple-300" />
+        </div>
+      </a>
 
       {/* Navigation Tabs */}
       <div className="flex flex-wrap gap-2 border-b border-slate-200 dark:border-slate-800 pb-2">

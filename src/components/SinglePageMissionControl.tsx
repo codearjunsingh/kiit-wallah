@@ -169,8 +169,8 @@ export const SinglePageMissionControl: React.FC = () => {
         </div>
       </div>
 
-      {/* QUICK LINK CARDS TO ZERO-TO-HERO AND PREREQUISITE INSPECTOR */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {/* QUICK LINK CARDS TO ZERO-TO-HERO, PREREQUISITE INSPECTOR & K-PREP */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div
           onClick={() => setActiveView('foundationZero')}
           className="p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md cursor-pointer hover:border-emerald-500 transition-all flex items-center justify-between"
@@ -194,6 +194,22 @@ export const SinglePageMissionControl: React.FC = () => {
           </div>
           <ArrowRight className="w-5 h-5 text-indigo-500 shrink-0" />
         </div>
+
+        <a
+          href="https://www.kprep.in/userboard"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="p-5 rounded-3xl bg-purple-950/40 border border-purple-500/40 shadow-md cursor-pointer hover:border-purple-400 transition-all flex items-center justify-between group"
+        >
+          <div>
+            <span className="text-[10px] font-black uppercase text-purple-300">Official KIIT Companion</span>
+            <h3 className="text-base font-black text-white mt-0.5 flex items-center gap-1.5">
+              <span>📚 K-Prep Student Portal</span>
+              <ExternalLink className="w-4 h-4 text-purple-400 group-hover:translate-x-0.5 transition-transform shrink-0" />
+            </h3>
+            <p className="text-xs text-slate-300">Notes, PYQ solutions & student tools at kprep.in.</p>
+          </div>
+        </a>
       </div>
 
       {/* 4-YEAR SEMESTER SYLLABUS HUB (SEM 1 TO SEM 8) */}

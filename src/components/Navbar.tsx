@@ -23,7 +23,8 @@ import {
   Library,
   Activity,
   Calculator,
-  HelpCircle
+  HelpCircle,
+  ExternalLink
 } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
@@ -151,6 +152,17 @@ export const Navbar: React.FC = () => {
 
           {/* Right Action Icons */}
           <div className="flex items-center space-x-2">
+            <a
+              href="https://www.kprep.in/userboard"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden md:flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 hover:bg-purple-500/20 text-xs font-bold transition-colors border border-purple-500/30"
+              title="Open K-Prep Notes & PYQ Portal"
+            >
+              <span>K-Prep</span>
+              <ExternalLink className="w-3.5 h-3.5 text-purple-500" />
+            </a>
+
             <button
               onClick={() => setIsSearchOpen(true)}
               className="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-600 dark:text-slate-300 text-xs font-bold transition-colors flex items-center space-x-1.5"
