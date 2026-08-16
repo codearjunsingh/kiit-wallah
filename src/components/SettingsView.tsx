@@ -41,7 +41,7 @@ export const SettingsView: React.FC = () => {
     const backupData: Record<string, any> = {};
     for (let i = 0; i < localStorage.length; i++) {
       const key = localStorage.key(i);
-      if (key && (key.startsWith('kiit_') || key.startsWith('pw_') || key.startsWith('cds_'))) {
+      if (key && (key.startsWith('kiit_') || key.startsWith('pw_') || key.startsWith('cds_') || key.startsWith('afcat_'))) {
         try {
           backupData[key] = JSON.parse(localStorage.getItem(key) || '""');
         } catch {

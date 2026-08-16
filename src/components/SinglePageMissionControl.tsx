@@ -20,7 +20,9 @@ import {
   GraduationCap,
   ArrowRight,
   Youtube,
-  Sparkles
+  Sparkles,
+  Shield,
+  Plane
 } from 'lucide-react';
 
 const getTodayDayName = (): string => {
@@ -120,6 +122,17 @@ export const SinglePageMissionControl: React.FC = () => {
           </div>
 
           <div
+            onClick={() => setActiveView('mathsMasterclass')}
+            className="p-3.5 rounded-2xl bg-indigo-900/60 border border-indigo-700/80 text-center cursor-pointer hover:border-indigo-400 transition-all shadow-md"
+          >
+            <p className="text-[10px] text-indigo-300 font-black uppercase flex items-center justify-center gap-1">
+              <span>📐 B.Tech Maths (10 CGPA)</span>
+              <ArrowRight className="w-3 h-3 text-indigo-400" />
+            </p>
+            <p className="text-xs font-black text-amber-300 mt-1">Shanti Narayan Track</p>
+          </div>
+
+          <div
             onClick={() => setActiveView('gateHq')}
             className="p-3.5 rounded-2xl bg-slate-800/80 border border-slate-700/80 text-center cursor-pointer hover:border-purple-500 transition-all"
           >
@@ -212,6 +225,39 @@ export const SinglePageMissionControl: React.FC = () => {
         </a>
       </div>
 
+      {/* DEFENSE OFFICERS PREPARATION TARGETS (CDS II & AFCAT II) */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div
+          onClick={() => setActiveView('cds')}
+          className="p-5 rounded-3xl bg-gradient-to-r from-emerald-950 via-slate-900 to-indigo-950 border border-emerald-500/40 shadow-lg cursor-pointer hover:scale-[1.01] transition-all flex items-center justify-between group text-white"
+        >
+          <div>
+            <div className="inline-flex items-center space-x-1.5 bg-emerald-500/20 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold text-emerald-300 mb-1">
+              <Shield className="w-3 h-3 text-amber-300" />
+              <span>UPSC CDS II 2029 Target Center</span>
+            </div>
+            <h3 className="text-base font-black text-white mt-0.5">🛡️ UPSC Combined Defence Services (CDS II)</h3>
+            <p className="text-xs text-emerald-200/80 mt-0.5">IMA / AFA / OTA / INA eligibility calculator, written syllabus checklists & 5-day SSB interview guide.</p>
+          </div>
+          <ArrowRight className="w-6 h-6 text-emerald-400 group-hover:translate-x-1 transition-transform shrink-0 ml-3" />
+        </div>
+
+        <div
+          onClick={() => setActiveView('afcat')}
+          className="p-5 rounded-3xl bg-gradient-to-r from-sky-950 via-indigo-950 to-slate-900 border border-sky-500/40 shadow-lg cursor-pointer hover:scale-[1.01] transition-all flex items-center justify-between group text-white"
+        >
+          <div>
+            <div className="inline-flex items-center space-x-1.5 bg-sky-500/20 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold text-sky-300 mb-1">
+              <Plane className="w-3 h-3 text-amber-300" />
+              <span>IAF AFCAT II 2029 Target Center</span>
+            </div>
+            <h3 className="text-base font-black text-white mt-0.5">✈️ IAF Air Force Common Admission Test (AFCAT II)</h3>
+            <p className="text-xs text-sky-200/80 mt-0.5">Flying & Ground Duty age calculator, Written + EKT Tech CSE syllabus, CPSS test & 5-day AFSB guide.</p>
+          </div>
+          <ArrowRight className="w-6 h-6 text-sky-400 group-hover:translate-x-1 transition-transform shrink-0 ml-3" />
+        </div>
+      </div>
+
       {/* 4-YEAR SEMESTER SYLLABUS HUB (SEM 1 TO SEM 8) */}
       <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-md space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-4">
@@ -228,11 +274,10 @@ export const SinglePageMissionControl: React.FC = () => {
               <button
                 key={semNum}
                 onClick={() => setSelectedSem(semNum)}
-                className={`px-3.5 py-1.5 rounded-xl text-xs font-black whitespace-nowrap transition-all ${
-                  selectedSem === semNum
+                className={`px-3.5 py-1.5 rounded-xl text-xs font-black whitespace-nowrap transition-all ${selectedSem === semNum
                     ? 'bg-emerald-500 text-slate-950 shadow-md'
                     : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900'
-                }`}
+                  }`}
               >
                 Sem {semNum}
               </button>
@@ -287,11 +332,10 @@ export const SinglePageMissionControl: React.FC = () => {
                       return (
                         <div
                           key={ch.id}
-                          className={`p-3 rounded-xl border text-xs transition-all flex items-center justify-between gap-2 ${
-                            isDone
+                          className={`p-3 rounded-xl border text-xs transition-all flex items-center justify-between gap-2 ${isDone
                               ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-300 dark:border-emerald-800 text-slate-900 dark:text-white'
                               : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-emerald-400'
-                          }`}
+                            }`}
                         >
                           <div
                             onClick={() => toggleSyllabusTopic(ch.id)}
@@ -352,20 +396,18 @@ export const SinglePageMissionControl: React.FC = () => {
                 <button
                   key={d}
                   onClick={() => setSelectedDay(d)}
-                  className={`px-3 py-1 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${
-                    selectedDay === d
+                  className={`px-3 py-1 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 shrink-0 ${selectedDay === d
                       ? 'bg-emerald-500 text-slate-950 font-black shadow-xs'
                       : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                  }`}
+                    }`}
                 >
                   <span>{d}</span>
                   {isToday && (
                     <span
-                      className={`text-[9px] px-1.5 py-0.5 rounded-md font-black uppercase tracking-wider ${
-                        selectedDay === d
+                      className={`text-[9px] px-1.5 py-0.5 rounded-md font-black uppercase tracking-wider ${selectedDay === d
                           ? 'bg-slate-950/20 text-slate-950'
                           : 'bg-emerald-500/20 text-emerald-600 dark:text-emerald-400'
-                      }`}
+                        }`}
                     >
                       Today
                     </span>

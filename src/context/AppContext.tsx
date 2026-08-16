@@ -35,6 +35,9 @@ interface AppContextType {
 
   checkedCds: Record<string, boolean>;
   toggleCdsTopic: (id: string) => void;
+
+  checkedAfcat: Record<string, boolean>;
+  toggleAfcatTopic: (id: string) => void;
   
   mySubscriptions: string[];
   setMySubscriptions: (channels: string[]) => void;
@@ -110,6 +113,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     return saved ? JSON.parse(saved) : {};
   });
 
+  const [checkedAfcat, setCheckedAfcat] = useState<Record<string, boolean>>(() => {
+    const saved = localStorage.getItem('kiit_checked_afcat');
+    return saved ? JSON.parse(saved) : {};
+  });
+
   const [mySubscriptions, setMySubscriptionsState] = useState<string[]>(() => {
     const saved = localStorage.getItem('kiit_subscriptions');
     return saved ? JSON.parse(saved) : [];
@@ -179,6 +187,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, [checkedCds]);
 
   useEffect(() => {
+    localStorage.setItem('kiit_checked_afcat', JSON.stringify(checkedAfcat));
+  }, [checkedAfcat]);
+
+  useEffect(() => {
     localStorage.setItem('kiit_subscriptions', JSON.stringify(mySubscriptions));
   }, [mySubscriptions]);
 
@@ -235,6 +247,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setCheckedCds(prev => ({ ...prev, [id]: !prev[id] }));
   };
 
+  const toggleAfcatTopic = (id: string) => {
+    setCheckedAfcat(prev => ({ ...prev, [id]: !prev[id] }));
+  };
+
   const resetProgress = () => {
     setCheckedSyllabus({});
     setCheckedFoundation({});
@@ -244,6 +260,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setCheckedSkills({});
     setCheckedGate({});
     setCheckedCds({});
+    setCheckedAfcat({});
     const keysToRemove = [
       'kiit_checked_syllabus',
       'kiit_checked_foundation',
@@ -255,6 +272,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       'kiit_gate_checked_topics',
       'kiit_checked_cds',
       'cds_questions_solved',
+      'kiit_checked_afcat',
+      'afcat_questions_solved',
       'kiit_coding_solved_count',
       'kiit_prereq_inspector_checked',
       'kiit_mastery_states',
@@ -293,6 +312,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         toggleGateTopic,
         checkedCds,
         toggleCdsTopic,
+        checkedAfcat,
+        toggleAfcatTopic,
         mySubscriptions,
         setMySubscriptions,
         darkMode,

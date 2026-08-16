@@ -45,6 +45,7 @@ export const Navbar: React.FC = () => {
 
   const primaryModules = [
     { id: 'dashboard', label: '🏠 KIIT Dashboard' },
+    { id: 'mathsMasterclass', label: '📐 B.Tech Maths (10 CGPA)' },
     { id: 'subjects', label: '📚 4-Year Curricula' },
     { id: 'notebookLmVault', label: '🔥 PYQ Vault (NotebookLM)' },
     { id: 'gateHq', label: '🎓 GATE CS Tracker' },
@@ -55,6 +56,7 @@ export const Navbar: React.FC = () => {
   const secondaryModules = [
     { id: 'sgpaCalculator', label: '🧮 SGPA & Target Calculator', icon: Calculator },
     { id: 'cds', label: '🛡️ UPSC CDS II Target', icon: Shield },
+    { id: 'afcat', label: '✈️ IAF AFCAT Target', icon: Shield },
     { id: 'skills', label: '💡 Skills & Beyond Syllabus', icon: Sparkles },
     { id: 'prereqInspector', label: '🔍 Prerequisite Inspector', icon: SearchIcon },
     { id: 'settings', label: '⚙️ Settings & Backup', icon: SettingsIcon },
@@ -96,11 +98,10 @@ export const Navbar: React.FC = () => {
                 <button
                   key={item.id}
                   onClick={() => setActiveView(item.id)}
-                  className={`flex items-center space-x-1 px-3 py-2 rounded-xl text-xs font-black transition-all ${
-                    isActive
+                  className={`flex items-center space-x-1 px-3 py-2 rounded-xl text-xs font-black transition-all ${isActive
                       ? 'bg-emerald-500 text-slate-950 shadow-md'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60'
-                  }`}
+                    }`}
                 >
                   <span>{item.label}</span>
                 </button>
@@ -111,11 +112,10 @@ export const Navbar: React.FC = () => {
             <div className="relative">
               <button
                 onClick={() => setIsMoreOpen(!isMoreOpen)}
-                className={`flex items-center space-x-1 px-3 py-2 rounded-xl text-xs font-black transition-all ${
-                  secondaryModules.some(m => m.id === activeView)
+                className={`flex items-center space-x-1 px-3 py-2 rounded-xl text-xs font-black transition-all ${secondaryModules.some(m => m.id === activeView)
                     ? 'bg-emerald-500 text-slate-950 shadow-md'
                     : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60'
-                }`}
+                  }`}
               >
                 <span>⚡ More Modules</span>
                 <ChevronDown className="w-3.5 h-3.5" />
@@ -134,11 +134,10 @@ export const Navbar: React.FC = () => {
                             setActiveView(item.id);
                             setIsMoreOpen(false);
                           }}
-                          className={`w-full text-left px-4 py-2.5 text-xs font-extrabold flex items-center space-x-2 transition-colors ${
-                            isActive
+                          className={`w-full text-left px-4 py-2.5 text-xs font-extrabold flex items-center space-x-2 transition-colors ${isActive
                               ? 'bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300'
                               : 'text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80'
-                          }`}
+                            }`}
                         >
                           <span>{item.label}</span>
                         </button>
@@ -152,17 +151,6 @@ export const Navbar: React.FC = () => {
 
           {/* Right Action Icons */}
           <div className="flex items-center space-x-2">
-            <a
-              href="https://www.kprep.in/userboard"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hidden md:flex items-center space-x-1.5 px-3 py-1.5 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 hover:bg-purple-500/20 text-xs font-bold transition-colors border border-purple-500/30"
-              title="Open K-Prep Notes & PYQ Portal"
-            >
-              <span>K-Prep</span>
-              <ExternalLink className="w-3.5 h-3.5 text-purple-500" />
-            </a>
-
             <button
               onClick={() => setIsSearchOpen(true)}
               className="px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-slate-600 dark:text-slate-300 text-xs font-bold transition-colors flex items-center space-x-1.5"
@@ -200,11 +188,10 @@ export const Navbar: React.FC = () => {
               <button
                 key={item.id}
                 onClick={() => setActiveView(item.id)}
-                className={`flex flex-col items-center justify-center py-1.5 px-1 rounded-xl transition-all ${
-                  isActive
+                className={`flex flex-col items-center justify-center py-1.5 px-1 rounded-xl transition-all ${isActive
                     ? 'text-emerald-600 dark:text-emerald-400 font-bold'
                     : 'text-slate-500 dark:text-slate-400 font-medium hover:text-slate-800 dark:hover:text-white'
-                }`}
+                  }`}
               >
                 <Icon className={`w-4 h-4 ${isActive ? 'scale-110' : ''} transition-transform`} />
                 <span className="text-[9px] mt-0.5 truncate">{item.label}</span>

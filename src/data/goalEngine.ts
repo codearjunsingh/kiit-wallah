@@ -33,6 +33,18 @@ export const MACRO_GOALS: GoalTarget[] = [
     ]
   },
   {
+    id: 'goal_afcat_2029',
+    title: 'IAF AFCAT II 2029 (Flying Branch / Technical Officer Target)',
+    category: 'Competitive Exam',
+    targetDate: 'August 2029',
+    readinessPct: 45,
+    dailyActions: [
+      'Solve 20 Reasoning & Military Aptitude questions (Spatial ability, dot situation, pattern completion)',
+      'EKT Computer Science Core CS concepts & Numerical Ability practice',
+      'Daily physical fitness check & CPSS preparation awareness'
+    ]
+  },
+  {
     id: 'goal_faang_dsa',
     title: 'Top Product Company / FAANG Placement Readiness',
     category: 'Career & Coding',

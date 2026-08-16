@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useApp } from '../context/AppContext';
-import { CDS_SYLLABUS, calculateCdsAttempts, SSB_INTERVIEW_STAGES, OFFICER_LIKE_QUALITIES } from '../data/cds';
+import { CDS_SYLLABUS, calculateCdsAttempts, SSB_INTERVIEW_STAGES, OFFICER_LIKE_QUALITIES, getCandidateAgeDetail } from '../data/cds';
 import { STUDENT_PROFILE } from '../data/profile';
 import {
   Shield,
@@ -17,13 +17,21 @@ import {
   ChevronRight,
   Flame,
   Check,
-  X
+  X,
+  UserCheck
 } from 'lucide-react';
 
 export const CdsView: React.FC = () => {
   const { checkedCds, toggleCdsTopic } = useApp();
 
-  const [inputDob, setInputDob] = useState<string>('2006-11-27');
+  const [inputDob, setInputDob] = useState<string>(() => {
+    return localStorage.getItem('cds_dob') || '2006-11-27';
+  });
+
+  const handleDobChange = (newDob: string) => {
+    setInputDob(newDob);
+    localStorage.setItem('cds_dob', newDob);
+  };
 
   const [questionsSolved, setQuestionsSolved] = useState<number>(() => {
     const saved = localStorage.getItem('cds_questions_solved');
@@ -42,7 +50,11 @@ export const CdsView: React.FC = () => {
   };
 
   const calculatedAttempts = calculateCdsAttempts(inputDob);
+  const candidateAgeDetail = getCandidateAgeDetail(inputDob);
+
   const eligibleImaAttempts = calculatedAttempts.filter(a => a.imaStatus === 'Eligible').length;
+  const eligibleInaAttempts = calculatedAttempts.filter(a => a.inaStatus === 'Eligible').length;
+  const eligibleAfaAttempts = calculatedAttempts.filter(a => a.afaStatus === 'Eligible').length;
   const eligibleOtaAttempts = calculatedAttempts.filter(a => a.otaStatus === 'Eligible').length;
 
   let totalTopics = 0;
@@ -58,7 +70,7 @@ export const CdsView: React.FC = () => {
 
   // Real-time dynamic CDS II 2029 Countdown (Approx Sept 02, 2029)
   const today = new Date();
-  const cdsDate = new Date('2029-09-02');
+  const cdsDate = new Date(2029, 8, 2);
   const daysToCds = Math.max(0, Math.ceil((cdsDate.getTime() - today.getTime()) / (1000 * 3600 * 24)));
 
   return (
@@ -77,18 +89,20 @@ export const CdsView: React.FC = () => {
               UPSC CDS II 2029 Preparation Center 🪖
             </h1>
             <p className="text-emerald-200 text-sm mt-1 max-w-xl font-medium">
-              Candidate: <strong>{STUDENT_PROFILE.studentName}</strong> • IMA / OTA Male Candidate Track
+              Candidate: <strong>{STUDENT_PROFILE.studentName}</strong> • Current Age: <strong className="text-amber-300">{candidateAgeDetail.currentAgeYearsMonths}</strong> ({candidateAgeDetail.dobFormatted})
             </p>
           </div>
 
           {/* Countdown & Attempt Badge */}
           <div className="flex items-center gap-4 bg-white/10 backdrop-blur-md p-4 rounded-2xl border border-white/10 shrink-0">
             <div className="text-center px-2">
-              <p className="text-[10px] text-emerald-200 uppercase font-extrabold">IMA / OTA Attempts</p>
-              <p className="text-xl font-black text-amber-300">{eligibleImaAttempts} IMA / {eligibleOtaAttempts} OTA</p>
+              <p className="text-[10px] text-emerald-200 uppercase font-extrabold">Eligible CDS Attempts</p>
+              <p className="text-lg sm:text-xl font-black text-amber-300">
+                {eligibleImaAttempts} IMA / {eligibleAfaAttempts} AFA / {eligibleOtaAttempts} OTA
+              </p>
             </div>
             <div className="text-center border-l border-white/10 pl-4">
-              <p className="text-[10px] text-emerald-200 uppercase font-extrabold">Countdown to CDS II 2029</p>
+              <p className="text-[10px] text-emerald-200 uppercase font-extrabold">Target Exam Countdown</p>
               <p className="text-2xl font-black text-white">{daysToCds} Days</p>
             </div>
           </div>
@@ -100,23 +114,28 @@ export const CdsView: React.FC = () => {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 dark:border-slate-800 pb-3">
           <div className="flex items-center space-x-2">
             <Calendar className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />
-            <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
-              Dynamic UPSC CDS Age Cutoff Calculator (Exact UPSC Notifications)
-            </h2>
+            <div>
+              <h2 className="text-base font-extrabold text-slate-900 dark:text-white">
+                Dynamic UPSC CDS Age & Eligibility Calculator
+              </h2>
+              <p className="text-xs text-slate-500 font-medium">
+                Current Age: <strong className="text-emerald-600 dark:text-emerald-400">{candidateAgeDetail.currentAgeYearsMonths}</strong> ({candidateAgeDetail.currentAgeYearsDecimal} Yrs) • Born {candidateAgeDetail.dobFormatted}
+              </p>
+            </div>
           </div>
 
           <div className="flex items-center space-x-2">
-            <label className="text-xs font-bold text-slate-500">Date of Birth:</label>
+            <label className="text-xs font-bold text-slate-500 shrink-0">Date of Birth:</label>
             <input
               type="date"
               value={inputDob}
-              onChange={e => setInputDob(e.target.value)}
+              onChange={e => handleDobChange(e.target.value)}
               className="p-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-emerald-500"
             />
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {calculatedAttempts.map((att, i) => (
             <div
               key={i}
@@ -133,31 +152,49 @@ export const CdsView: React.FC = () => {
 
               <div className="space-y-1 text-[11px]">
                 <p className="text-slate-600 dark:text-slate-400 font-medium">
-                  Age at Entry: <strong>{att.ageAtEntry}</strong> (Commencing {att.courseCommencement})
+                  Age at Entry: <strong className="text-slate-900 dark:text-slate-100">{att.ageAtEntry}</strong>
+                </p>
+                <p className="text-[10px] text-slate-400">
+                  Course: {att.courseCommencement}
                 </p>
 
-                <div className="flex items-center justify-between pt-1">
-                  <span className="text-slate-500">IMA (Max 24):</span>
-                  <span className={`px-2 py-0.5 rounded text-[10px] font-black flex items-center gap-1 ${
-                    att.imaStatus === 'Eligible'
-                      ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'
-                      : 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300'
-                  }`}>
-                    {att.imaStatus === 'Eligible' ? <Check className="w-3 h-3" /> : <X className="w-3 h-3" />}
-                    <span>{att.imaStatus}</span>
-                  </span>
-                </div>
+                {/* Academy Wing Statuses */}
+                <div className="space-y-1 pt-1.5 border-t border-slate-200/60 dark:border-slate-700/60">
+                  <div className="flex items-center justify-between">
+                    <span className="text-slate-500 font-semibold text-[10px]">IMA (19-24):</span>
+                    <span className={`px-1.5 py-0.5 rounded text-[10px] font-black flex items-center gap-0.5 ${
+                      att.imaStatus === 'Eligible'
+                        ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'
+                        : 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300'
+                    }`}>
+                      {att.imaStatus === 'Eligible' ? <Check className="w-3 h-3" /> : <X className="w-3 h-3" />}
+                      <span>{att.imaStatus === 'Eligible' ? 'Eligible' : att.imaStatus.includes('Over') ? 'Overaged' : 'Underage'}</span>
+                    </span>
+                  </div>
 
-                <div className="flex items-center justify-between">
-                  <span className="text-slate-500">OTA (Max 25):</span>
-                  <span className={`px-2 py-0.5 rounded text-[10px] font-black flex items-center gap-1 ${
-                    att.otaStatus === 'Eligible'
-                      ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'
-                      : 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300'
-                  }`}>
-                    {att.otaStatus === 'Eligible' ? <Check className="w-3 h-3" /> : <X className="w-3 h-3" />}
-                    <span>{att.otaStatus}</span>
-                  </span>
+                  <div className="flex items-center justify-between">
+                    <span className="text-slate-500 font-semibold text-[10px]">AFA (20-24):</span>
+                    <span className={`px-1.5 py-0.5 rounded text-[10px] font-black flex items-center gap-0.5 ${
+                      att.afaStatus === 'Eligible'
+                        ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'
+                        : 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300'
+                    }`}>
+                      {att.afaStatus === 'Eligible' ? <Check className="w-3 h-3" /> : <X className="w-3 h-3" />}
+                      <span>{att.afaStatus === 'Eligible' ? 'Eligible' : att.afaStatus.includes('Over') ? 'Overaged' : 'Underage'}</span>
+                    </span>
+                  </div>
+
+                  <div className="flex items-center justify-between">
+                    <span className="text-slate-500 font-semibold text-[10px]">OTA (19-25):</span>
+                    <span className={`px-1.5 py-0.5 rounded text-[10px] font-black flex items-center gap-0.5 ${
+                      att.otaStatus === 'Eligible'
+                        ? 'bg-emerald-100 dark:bg-emerald-950 text-emerald-800 dark:text-emerald-300'
+                        : 'bg-rose-100 dark:bg-rose-950 text-rose-800 dark:text-rose-300'
+                    }`}>
+                      {att.otaStatus === 'Eligible' ? <Check className="w-3 h-3" /> : <X className="w-3 h-3" />}
+                      <span>{att.otaStatus === 'Eligible' ? 'Eligible' : att.otaStatus.includes('Over') ? 'Overaged' : 'Underage'}</span>
+                    </span>
+                  </div>
                 </div>
               </div>
 

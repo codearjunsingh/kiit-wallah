@@ -16,6 +16,7 @@ const CalendarView = lazy(() => import('./components/CalendarView').then(m => ({
 const CountdownView = lazy(() => import('./components/CountdownView').then(m => ({ default: m.CountdownView })));
 const KnowledgeGraphView = lazy(() => import('./components/KnowledgeGraphView').then(m => ({ default: m.KnowledgeGraphView })));
 const CdsView = lazy(() => import('./components/CdsView').then(m => ({ default: m.CdsView })));
+const AfcatView = lazy(() => import('./components/AfcatView').then(m => ({ default: m.AfcatView })));
 const LifeHealthView = lazy(() => import('./components/LifeHealthView').then(m => ({ default: m.LifeHealthView })));
 const UniversalLibraryView = lazy(() => import('./components/UniversalLibraryView').then(m => ({ default: m.UniversalLibraryView })));
 const FaqView = lazy(() => import('./components/FaqView').then(m => ({ default: m.FaqView })));
@@ -30,6 +31,7 @@ const LearnUniversalView = lazy(() => import('./components/LearnUniversalView').
 const MonthlyCalendar = lazy(() => import('./components/MonthlyCalendar').then(m => ({ default: m.MonthlyCalendar })));
 const SgpaCalculatorView = lazy(() => import('./components/SgpaCalculatorView').then(m => ({ default: m.SgpaCalculatorView })));
 const NotebookLmVaultView = lazy(() => import('./components/NotebookLmVaultView').then(m => ({ default: m.NotebookLmVaultView })));
+const MathsMasterclassView = lazy(() => import('./components/MathsMasterclassView').then(m => ({ default: m.MathsMasterclassView })));
 
 const LoadingFallback: React.FC = () => (
   <div className="flex items-center justify-center min-h-[60vh]">
@@ -47,6 +49,7 @@ const MainContent: React.FC = () => {
     <main className="max-w-screen-2xl mx-auto px-3 sm:px-6 lg:px-8 pt-4 pb-24 lg:py-6">
       <Suspense fallback={<LoadingFallback />}>
         {activeView === 'dashboard' && <SinglePageMissionControl />}
+        {activeView === 'mathsMasterclass' && <MathsMasterclassView />}
         {activeView === 'subjects' && <SubjectsView />}
         {activeView === 'notebookLmVault' && <NotebookLmVaultView />}
         {activeView === 'gateHq' && <GateHqView />}
@@ -58,6 +61,7 @@ const MainContent: React.FC = () => {
         {activeView === 'settings' && <SettingsView />}
         {activeView === 'knowledgeGraph' && <KnowledgeGraphView />}
         {activeView === 'cds' && <CdsView />}
+        {activeView === 'afcat' && <AfcatView />}
         {activeView === 'lifeHealth' && <LifeHealthView />}
         {activeView === 'universalLibrary' && <UniversalLibraryView />}
         {activeView === 'faq' && <FaqView />}
