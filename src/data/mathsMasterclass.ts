@@ -701,5 +701,66 @@ export const MATHS_MASTERCLASS_LECTURES: MathLecture[] = [
       question: 'Find Fourier series for f(x) = x^2 in [-pi, pi]. Deduce 1 - 1/2^2 + 1/3^2 - ... = pi^2/12.',
       solutionOutline: 'f(x) is even => bn = 0. a0 = (2/pi) integral_0^pi x^2 dx = 2 pi^2 / 3. an = 4(-1)^n / n^2. f(x) = pi^2/3 + 4 sum [(-1)^n/n^2] cos(nx). At x=0: sum = pi^2/12.'
     }
+  },
+  {
+    id: 'phase_13',
+    phaseNumber: 13,
+    levelCategory: 'Stage 3: Advanced (Series Solutions & Special Functions)',
+    chapterNumber: 'Kreyszig Ch. 5',
+    chapterTitle: 'Series Solutions of ODEs, Frobenius & Special Functions',
+    moduleName: 'Phase 13: Series Solutions & Special Functions',
+    lectureTitle: '🔥 Phase 13: Power Series, Frobenius Method, Bessel & Legendre Functions',
+    bookReference: 'Erwin Kreyszig Ch. 5 (pp. 167–215)',
+    examImportance: 'Very High (Advanced BTech & GATE)',
+    ytSearchQuery: 'frobenius method bessel functions legendre polynomials gajendra purohit',
+    ytChannelRecommendation: 'Gajendra Purohit / NPTEL',
+    ytPlaylistLink: 'https://www.youtube.com/playlist?list=PLU6SqdYcYsfS0G_WzE_6hL7105S0wB3E_',
+    oneShotDuration: '4.5 Hours',
+    keyFormulas: [
+      'Power Series: y = sum_{n=0}^inf a_n x^n',
+      'Frobenius Method: y = x^r sum_{n=0}^inf a_n x^n',
+      'Bessel Equation: x^2 y\'\' + x y\' + (x^2 - nu^2)y = 0',
+      'Legendre Equation: (1-x^2)y\'\' - 2x y\' + n(n+1)y = 0'
+    ],
+    algorithmSteps: [
+      '1. Identify ordinary vs singular points of the ODE.',
+      '2. For regular singular points, write indicial equation to solve for roots r1 and r2.',
+      '3. Derive recurrence relations and express general solution in terms of Bessel or Legendre functions.'
+    ],
+    pyqSample: {
+      question: 'Find indicial equation for x^2 y\'\' + x y\' + (x^2 - 1/4)y = 0.',
+      solutionOutline: 'r(r-1) + r - 1/4 = 0 => r^2 - 1/4 = 0 => r = 1/2, -1/2.'
+    }
+  },
+  {
+    id: 'phase_14',
+    phaseNumber: 14,
+    levelCategory: 'Stage 4: Computational Math & Python Simulation',
+    chapterNumber: 'Kreyszig Ch. 19 & 21',
+    chapterTitle: 'Numerical DE Solutions & SymPy/SciPy Integration',
+    moduleName: 'Phase 14: Computational DEs & Python Simulation',
+    lectureTitle: '🔥 Phase 14: Euler, RK4 & Python Numerical Simulation',
+    bookReference: 'Kreyszig Ch. 21 (pp. 890–930) & SymPy Docs',
+    examImportance: 'High (Practical & AI/ML Projects)',
+    ytSearchQuery: 'numerical methods python differential equations sympy scipy',
+    ytChannelRecommendation: 'Corey Schafer / Computerphile',
+    ytPlaylistLink: 'https://www.youtube.com/playlist?list=PL-osiE80TeTskrapNbzXhwoFUiLCjGgC7',
+    oneShotDuration: '3.5 Hours',
+    keyFormulas: [
+      'Euler Method: y_{n+1} = y_n + h f(x_n, y_n)',
+      'RK4 Step: k1=h f, k2=h f(x+h/2, y+k1/2), k3=h f(x+h/2, y+k2/2), k4=h f(x+h, y+k3)',
+      'Python SymPy: sympy.dsolve(ode, y(x))'
+    ],
+    algorithmSteps: [
+      '1. Define initial values x0, y0 and step size h.',
+      '2. Calculate k1, k2, k3, k4 slopes for RK4 method.',
+      '3. Update y_{n+1} = y_n + (1/6)(k1 + 2k2 + 2k3 + k4).',
+      '4. Verify symbolic ODE solutions in Python using sympy.dsolve().'
+    ],
+    pyqSample: {
+      question: 'Using Euler method with h=0.1, find y(0.1) for dy/dx = x + y, y(0)=1.',
+      solutionOutline: 'y(0.1) = y(0) + h f(0, 1) = 1 + 0.1(0 + 1) = 1.1.'
+    }
   }
 ];
+
