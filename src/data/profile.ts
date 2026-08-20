@@ -55,22 +55,22 @@ export interface ClassSlot {
 // Official Class Timetable for Section A26 (Scheme A - Autumn 2026)
 export const SECTION_A26_TIMETABLE: ClassSlot[] = [
   // MONDAY
-  { day: 'Monday', time: '10:10 - 11:10', subject: 'Engineering Elective (Classes as per Elective Section)', room: 'Room 104 / 105 Campus-8', type: 'Theory' },
+  { day: 'Monday', time: '10:10 - 11:10', subject: 'Basic Civil Engineering (BCE)', room: 'Room 104 / 105, Campus-8', type: 'Theory' },
   { day: 'Monday', time: '11:20 - 12:20', subject: 'Science of Living Systems (ScLS)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Monday', time: '12:20 - 13:20', subject: 'Basics of Electrical Engineering (BEE)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Monday', time: '15:00 - 18:00', subject: 'Introduction to Computer Programming (CS13003 Lab)', room: 'Room C15-B-WL-101, Campus-15', type: 'Lab' },
+  { day: 'Monday', time: '12:20 - 13:20', subject: 'Basic Electrical Engineering (BEE)', room: 'Room 201, Campus-8', type: 'Theory' },
+  { day: 'Monday', time: '15:00 - 18:00', subject: 'Intro. to Computer Programming (ICP Lab)', room: 'Room C15-B-WL-101, Campus-15', type: 'Lab' },
 
   // TUESDAY
-  { day: 'Tuesday', time: '09:00 - 10:00', subject: 'Calculus and Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Tuesday', time: '10:10 - 11:10', subject: 'Engineering Elective (Classes as per Elective Section)', room: 'Room 104 / 105 Campus-8', type: 'Theory' },
-  { day: 'Tuesday', time: '11:20 - 12:20', subject: 'Calculus and Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
+  { day: 'Tuesday', time: '09:00 - 10:00', subject: 'Calculus & Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
+  { day: 'Tuesday', time: '10:10 - 11:10', subject: 'Basic Civil Engineering (BCE)', room: 'Room 104 / 105, Campus-8', type: 'Theory' },
+  { day: 'Tuesday', time: '11:20 - 12:20', subject: 'Calculus & Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
   { day: 'Tuesday', time: '12:20 - 13:20', subject: 'Universal Human Values (UHV)', room: 'Room 201, Campus-8', type: 'Theory' },
 
   // WEDNESDAY
-  { day: 'Wednesday', time: '10:00 - 11:00', subject: 'Calculus and Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Wednesday', time: '11:20 - 12:20', subject: 'Calculus and Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
+  { day: 'Wednesday', time: '10:00 - 11:00', subject: 'Calculus & Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
+  { day: 'Wednesday', time: '11:20 - 12:20', subject: 'Calculus & Differential Equations (C&DE)', room: 'Room 201, Campus-8', type: 'Theory' },
   { day: 'Wednesday', time: '12:20 - 13:20', subject: 'Physics (PHY)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Wednesday', time: '15:00 - 18:00', subject: 'Introduction to Computer Programming (CS13003 Lab)', room: 'Room C15-B-WL-101, Campus-15', type: 'Lab' },
+  { day: 'Wednesday', time: '15:00 - 18:00', subject: 'Intro. to Computer Programming (ICP Lab)', room: 'Room C15-B-WL-101, Campus-15', type: 'Lab' },
 
   // THURSDAY
   { day: 'Thursday', time: '09:00 - 10:00', subject: 'Universal Human Values (UHV)', room: 'Room 201, Campus-8', type: 'Theory' },
@@ -80,9 +80,9 @@ export const SECTION_A26_TIMETABLE: ClassSlot[] = [
 
   // FRIDAY
   { day: 'Friday', time: '08:50 - 09:50', subject: 'Universal Human Values (UHV)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Friday', time: '09:50 - 10:50', subject: 'Basics of Electrical Engineering (BEE)', room: 'Room 201, Campus-8', type: 'Theory' },
+  { day: 'Friday', time: '09:50 - 10:50', subject: 'Basic Electrical Engineering (BEE)', room: 'Room 201, Campus-8', type: 'Theory' },
   { day: 'Friday', time: '11:00 - 12:00', subject: 'Physics (PHY)', room: 'Room 201, Campus-8', type: 'Theory' },
-  { day: 'Friday', time: '14:00 - 16:00', subject: 'Physics Laboratory (PH19001 Lab)', room: 'Lab Complex, Campus-3', type: 'Lab' }
+  { day: 'Friday', time: '14:00 - 16:00', subject: 'Physics Laboratory (PHY Lab)', room: 'Lab Complex, Campus-3', type: 'Lab' }
 ];
 
 // Official Class Timetable for Section B1 (Scheme B - Autumn 2026)
