@@ -15,7 +15,7 @@ export const FoundationZeroView: React.FC = () => {
   const [selectedSubject, setSelectedSubject] = useState<string>('All');
   const [selectedClass, setSelectedClass] = useState<string>('All');
 
-  const subjects = ['All', 'Maths', 'Physics', 'Chemistry', 'English', 'General Knowledge'];
+  const subjects = ['All', 'Maths', 'Physics', 'Basic Electrical', 'Chemistry', 'English', 'General Knowledge'];
   const classes = ['All', 'Class 6', 'Class 7', 'Class 8', 'Class 9', 'Class 10', 'Class 11', 'Class 12'];
 
   const filteredTopics = FOUNDATION_ZERO_TOPICS.filter(topic => {

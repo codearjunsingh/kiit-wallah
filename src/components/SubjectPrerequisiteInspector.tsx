@@ -48,7 +48,7 @@ export const SubjectPrerequisiteInspector: React.FC = () => {
         <div className="flex items-center space-x-2 overflow-x-auto pb-1 scrollbar-none">
           {SUBJECT_PREREQUISITE_MAP.map((item, idx) => (
             <button
-              key={item.subjectCode}
+              key={item.chapterId || idx}
               onClick={() => setSelectedIdx(idx)}
               className={`px-4 py-2 rounded-2xl text-xs font-black whitespace-nowrap transition-all ${
                 selectedIdx === idx

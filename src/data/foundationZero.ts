@@ -1,6 +1,6 @@
 export interface FoundationTopic {
   id: string;
-  subject: 'Maths' | 'Physics' | 'Chemistry' | 'English' | 'General Knowledge';
+  subject: 'Maths' | 'Physics' | 'Basic Electrical' | 'Chemistry' | 'English' | 'General Knowledge';
   classLevel: 'Class 6' | 'Class 7' | 'Class 8' | 'Class 9' | 'Class 10' | 'Class 11' | 'Class 12';
   title: string;
   simpleAnalogy: string;
@@ -252,6 +252,122 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
   },
 
   // ==========================================
+  // BASIC ELECTRICAL ENGINEERING (CLASS 6 TO 12)
+  // ==========================================
+  {
+    id: 'f_ee_6_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 6',
+    title: 'Electric Charge, Cells, Switches & Conductors/Insulators',
+    simpleAnalogy: 'Electric current is like water flowing through a hose; the cell is the water pump.',
+    plainAnalogy: 'Electric current is like water flowing through a hose; the cell is the water pump.',
+    whyNeeded: 'Underpins electrical energy sources and current loops in BEE.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 1',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 1',
+    youtubeSearchQuery: 'class 6 electricity and circuits basics',
+    order: 17,
+    prerequisites: []
+  },
+  {
+    id: 'f_ee_7_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 7',
+    title: 'Electric Current Effects, Heating (I^2*R) & Circuit Symbols',
+    simpleAnalogy: 'Current flowing through a thin wire causes friction and generates heat like rubbing hands together.',
+    plainAnalogy: 'Current flowing through a thin wire causes friction and generates heat like rubbing hands together.',
+    whyNeeded: 'Explains resistor power dissipation P = I^2*R and thermal loss in transformers.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 1 & 4',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 1 & 4',
+    youtubeSearchQuery: 'class 7 heating effects of electric current',
+    order: 18,
+    prerequisites: ['f_ee_6_1']
+  },
+  {
+    id: 'f_ee_8_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 8',
+    title: 'Chemical & Magnetic Effects of Electric Current',
+    simpleAnalogy: 'Current flowing through a coil creates an invisible magnetic field like a permanent magnet.',
+    plainAnalogy: 'Current flowing through a coil creates an invisible magnetic field like a permanent magnet.',
+    whyNeeded: 'Prerequisite for magnetic circuits, solenoids, and electrical machine torque generation.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 4 & 5',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 4 & 5',
+    youtubeSearchQuery: 'class 8 chemical and magnetic effects of current',
+    order: 19,
+    prerequisites: ['f_ee_7_1']
+  },
+  {
+    id: 'f_ee_9_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 9',
+    title: 'Work, Electrical Energy & Power Dissipation (P = VI)',
+    simpleAnalogy: 'Voltage is the push (Volts), current is the volume (Amps), and power is total work done per second.',
+    plainAnalogy: 'Voltage is the push (Volts), current is the volume (Amps), and power is total work done per second.',
+    whyNeeded: 'Essential for calculating DC network power and energy billing in kilowatt-hours.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 1',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 1',
+    youtubeSearchQuery: 'class 9 work energy power electrical',
+    order: 20,
+    prerequisites: ['f_ee_8_1']
+  },
+  {
+    id: 'f_ee_10_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 10',
+    title: 'Ohm Law (V = IR), Series & Parallel Resistors & Household Wiring',
+    simpleAnalogy: 'Series resistors are toll booths in a single lane; parallel resistors are adding extra lanes to cut traffic.',
+    plainAnalogy: 'Series resistors are toll booths in a single lane; parallel resistors are adding extra lanes to cut traffic.',
+    whyNeeded: 'Direct prerequisite for Nodal Analysis, Mesh Analysis, and Network Theorems.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 1',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 1',
+    youtubeSearchQuery: 'class 10 electricity ohm law series parallel',
+    order: 21,
+    prerequisites: ['f_ee_9_1']
+  },
+  {
+    id: 'f_ee_11_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 11',
+    title: 'AC Sinusoidal Waveforms & Complex Numbers (a + jb)',
+    simpleAnalogy: 'AC voltage swings back and forth like a pendulum; complex numbers track both magnitude and angle.',
+    plainAnalogy: 'AC voltage swings back and forth like a pendulum; complex numbers track both magnitude and angle.',
+    whyNeeded: 'Core foundation for Single-Phase AC impedance Z = R + jX and phasor diagrams.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 2',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 2',
+    youtubeSearchQuery: 'class 11 complex numbers phasor representation',
+    order: 22,
+    prerequisites: ['f_ee_10_1']
+  },
+  {
+    id: 'f_ee_12_1',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 12',
+    title: 'Kirchhoff Laws (KCL & KVL), Inductors (L) & Capacitors (C)',
+    simpleAnalogy: 'KCL says what enters a junction must leave; KVL says total voltage gained around a loop equals total dropped.',
+    plainAnalogy: 'KCL says what enters a junction must leave; KVL says total voltage gained around a loop equals total dropped.',
+    whyNeeded: 'The cornerstone of all university circuit analysis methods in EE10002.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 1 & 2',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 1 & 2',
+    youtubeSearchQuery: 'class 12 kirchhoff laws KCL KVL inductors capacitors',
+    order: 23,
+    prerequisites: ['f_ee_11_1']
+  },
+  {
+    id: 'f_ee_12_2',
+    subject: 'Basic Electrical',
+    classLevel: 'Class 12',
+    title: 'Electromagnetic Induction & Faraday Law (e = -N dΦ/dt)',
+    simpleAnalogy: 'Moving a magnet through a coil generates electric voltage proportional to speed of movement.',
+    plainAnalogy: 'Moving a magnet through a coil generates electric voltage proportional to speed of movement.',
+    whyNeeded: 'Required to understand Transformers, DC Generators, and 3-Phase Induction Motors.',
+    kiitSubjectLink: 'Basic Electrical EE10002 Module 4 & 5',
+    feedsIntoCollege: 'Basic Electrical EE10002 Module 4 & 5',
+    youtubeSearchQuery: 'class 12 electromagnetic induction faraday law',
+    order: 24,
+    prerequisites: ['f_ee_12_1']
+  },
+
+  // ==========================================
   // PHYSICS (CLASS 6 TO 12)
   // ==========================================
   {
@@ -265,21 +381,21 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Physics PH10005',
     feedsIntoCollege: 'Physics PH10005',
     youtubeSearchQuery: 'class 6 motion and measurement of distances',
-    order: 17,
+    order: 25,
     prerequisites: []
   },
   {
     id: 'f_p_7_1',
     subject: 'Physics',
     classLevel: 'Class 7',
-    title: 'Heat, Temperature & Electric Current Effects',
+    title: 'Heat, Temperature & Optics Basics',
     simpleAnalogy: 'Heat flows from hot objects to cold objects like water flowing downhill.',
     plainAnalogy: 'Heat flows from hot objects to cold objects like water flowing downhill.',
-    whyNeeded: 'Thermodynamics & Basic Electrical circuit heat loss (I^2*R).',
-    kiitSubjectLink: 'Basic Electrical & Physics',
-    feedsIntoCollege: 'Basic Electrical & Physics',
-    youtubeSearchQuery: 'class 7 heat and electric current',
-    order: 18,
+    whyNeeded: 'Thermodynamics & fundamental thermal state equations.',
+    kiitSubjectLink: 'Physics PH10005',
+    feedsIntoCollege: 'Physics PH10005',
+    youtubeSearchQuery: 'class 7 heat and temperature optics',
+    order: 26,
     prerequisites: ['f_p_6_1']
   },
   {
@@ -287,13 +403,13 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     subject: 'Physics',
     classLevel: 'Class 8',
     title: 'Force, Pressure, Friction & Sound Waves',
-    simpleAnalogy: 'Friction is grip between surfaces; pressure is force applied over an area.',
-    plainAnalogy: 'Friction is grip between surfaces; pressure is force applied over an area.',
+    simpleAnalogy: 'Friction is grip between surfaces; sound is vibrations pushing air molecules back and forth.',
+    plainAnalogy: 'Friction is grip between surfaces; sound is vibrations pushing air molecules back and forth.',
     whyNeeded: 'Fundamental mechanical forces & wave motion principles.',
-    kiitSubjectLink: 'Physics & Workshop Practice',
-    feedsIntoCollege: 'Physics & Workshop Practice',
-    youtubeSearchQuery: 'class 8 force and pressure friction',
-    order: 19,
+    kiitSubjectLink: 'Physics PH10005 Unit 1',
+    feedsIntoCollege: 'Physics PH10005 Unit 1',
+    youtubeSearchQuery: 'class 8 force and pressure friction sound waves',
+    order: 27,
     prerequisites: ['f_p_7_1']
   },
   {
@@ -307,21 +423,21 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Physics PH10005',
     feedsIntoCollege: 'Physics PH10005',
     youtubeSearchQuery: 'class 9 motion newton laws gravitation',
-    order: 20,
+    order: 28,
     prerequisites: ['f_p_8_1']
   },
   {
     id: 'f_p_10_1',
     subject: 'Physics',
     classLevel: 'Class 10',
-    title: 'Light Reflection, Refraction, Lenses & Electricity (Ohm Law)',
-    simpleAnalogy: 'Ohm law (V = I*R) is like water pressure (V) pushing water flow (I) through a narrow pipe (R).',
-    plainAnalogy: 'Ohm law (V = I*R) is like water pressure (V) pushing water flow (I) through a narrow pipe (R).',
-    whyNeeded: 'Prerequisite for Basic Electrical (EE10002) and Basic Electronics (EC10005).',
-    kiitSubjectLink: 'Basic Electrical & Basic Electronics',
-    feedsIntoCollege: 'Basic Electrical & Basic Electronics',
-    youtubeSearchQuery: 'class 10 electricity ohm law light refraction',
-    order: 21,
+    title: 'Light Reflection, Refraction, Lenses & Spherical Mirrors',
+    simpleAnalogy: 'Light bends when passing from air to water like a shopping cart turning when one wheel hits mud.',
+    plainAnalogy: 'Light bends when passing from air to water like a shopping cart turning when one wheel hits mud.',
+    whyNeeded: 'Prerequisite for Wave Optics, Interference, and Diffraction in PH10005.',
+    kiitSubjectLink: 'Physics PH10005 Module 1',
+    feedsIntoCollege: 'Physics PH10005 Module 1',
+    youtubeSearchQuery: 'class 10 light reflection refraction lenses',
+    order: 29,
     prerequisites: ['f_p_9_1']
   },
   {
@@ -329,13 +445,13 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     subject: 'Physics',
     classLevel: 'Class 11',
     title: 'Units, Dimensions, Vectors & Kinematics (Class 11)',
-    simpleAnalogy: 'Measuring physical quantities with units and velocity vectors.',
-    plainAnalogy: 'Measuring physical quantities with units and velocity vectors.',
-    whyNeeded: 'Physics lab measurements and vector calculus in Maxwell equations.',
-    kiitSubjectLink: 'Physics PH10005 Unit 2',
-    feedsIntoCollege: 'Physics PH10005 Unit 2',
+    simpleAnalogy: 'Measuring physical quantities with units and velocity vectors in 2D and 3D space.',
+    plainAnalogy: 'Measuring physical quantities with units and velocity vectors in 2D and 3D space.',
+    whyNeeded: 'Vector calculus operators (div, grad, curl) in Maxwell EM equations.',
+    kiitSubjectLink: 'Physics PH10005 Module 2',
+    feedsIntoCollege: 'Physics PH10005 Module 2',
     youtubeSearchQuery: 'class 11 units dimensions vectors kinematics',
-    order: 22,
+    order: 30,
     prerequisites: ['f_p_10_1']
   },
   {
@@ -343,56 +459,70 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     subject: 'Physics',
     classLevel: 'Class 11',
     title: 'Oscillations and Simple Harmonic Motion (SHM)',
-    simpleAnalogy: 'Pendulum swinging back and forth around an equilibrium point.',
-    plainAnalogy: 'Pendulum swinging back and forth around an equilibrium point.',
-    whyNeeded: 'Damped and forced oscillations in Engineering Physics Unit 1.',
-    kiitSubjectLink: 'Physics PH10005 Unit 1',
-    feedsIntoCollege: 'Physics PH10005 Unit 1',
-    youtubeSearchQuery: 'class 11 oscillations shm',
-    order: 23,
+    simpleAnalogy: 'A clock pendulum swinging back and forth around an equilibrium position.',
+    plainAnalogy: 'A clock pendulum swinging back and forth around an equilibrium position.',
+    whyNeeded: 'Direct prerequisite for Damped and Forced Oscillations in PH10005 Module 1.',
+    kiitSubjectLink: 'Physics PH10005 Module 1',
+    feedsIntoCollege: 'Physics PH10005 Module 1',
+    youtubeSearchQuery: 'class 11 oscillations simple harmonic motion',
+    order: 31,
     prerequisites: ['f_p_11_1']
   },
   {
     id: 'f_p_12_1',
     subject: 'Physics',
     classLevel: 'Class 12',
-    title: 'Wave Optics: Interference & Diffraction',
-    simpleAnalogy: 'Light waves overlapping to form bright and dark fringes.',
-    plainAnalogy: 'Light waves overlapping to form bright and dark fringes.',
-    whyNeeded: 'Newtons Rings and Diffraction Grating in Physics Unit 1-4.',
-    kiitSubjectLink: 'Physics PH10005 Unit 1',
-    feedsIntoCollege: 'Physics PH10005 Unit 1',
+    title: 'Wave Optics: Huygens Principle, Interference & Diffraction',
+    simpleAnalogy: 'Ripples from two stones dropped in water overlapping to form bright peaks and dark troughs.',
+    plainAnalogy: 'Ripples from two stones dropped in water overlapping to form bright peaks and dark troughs.',
+    whyNeeded: 'Newton Rings, Michelson Interferometer & Diffraction Gratings in PH10005 Module 1.',
+    kiitSubjectLink: 'Physics PH10005 Module 1',
+    feedsIntoCollege: 'Physics PH10005 Module 1',
     youtubeSearchQuery: 'class 12 wave optics interference diffraction',
-    order: 24,
+    order: 32,
     prerequisites: ['f_p_11_2']
   },
   {
     id: 'f_p_12_2',
     subject: 'Physics',
     classLevel: 'Class 12',
-    title: 'Dual Nature of Radiation, Quantum Physics & Laser Basics',
-    simpleAnalogy: 'Light behaves both as a continuous wave and discrete photon particles.',
-    plainAnalogy: 'Light behaves both as a continuous wave and discrete photon particles.',
-    whyNeeded: 'Schrodinger equation and quantum mechanics in Engineering Physics.',
-    kiitSubjectLink: 'Physics PH10005 Unit 3',
-    feedsIntoCollege: 'Physics PH10005 Unit 3',
-    youtubeSearchQuery: 'class 12 quantum physics photoelectric effect',
-    order: 25,
+    title: 'Dual Nature of Matter, Photoelectric Effect & De Broglie Wavelength',
+    simpleAnalogy: 'Light behaves like a continuous ocean wave AND discrete photon packets hitting solar panels.',
+    plainAnalogy: 'Light behaves like a continuous ocean wave AND discrete photon packets hitting solar panels.',
+    whyNeeded: 'Quantum Wavefunctions and Schrödinger Equation in PH10005 Module 3.',
+    kiitSubjectLink: 'Physics PH10005 Module 3',
+    feedsIntoCollege: 'Physics PH10005 Module 3',
+    youtubeSearchQuery: 'class 12 photoelectric effect de broglie wavelength',
+    order: 33,
     prerequisites: ['f_p_12_1']
   },
   {
     id: 'f_p_12_3',
     subject: 'Physics',
     classLevel: 'Class 12',
-    title: 'Semiconductor Electronics: p-n Junction, Diodes & Transistors',
-    simpleAnalogy: 'One-way electronic valves that control current flow.',
-    plainAnalogy: 'One-way electronic valves that control current flow.',
-    whyNeeded: 'Basic Electronics EC10005 & Digital Logic Systems.',
-    kiitSubjectLink: 'Basic Electronics EC10005',
-    feedsIntoCollege: 'Basic Electronics EC10005',
-    youtubeSearchQuery: 'class 12 semiconductor electronics',
-    order: 26,
+    title: 'Electrostatics, Gauss Law & Electromagnetic Induction',
+    simpleAnalogy: 'Electric flux counting field lines piercing a surface like rain hitting an umbrella.',
+    plainAnalogy: 'Electric flux counting field lines piercing a surface like rain hitting an umbrella.',
+    whyNeeded: 'Deriving Maxwell 4 Differential Equations in PH10005 Module 2.',
+    kiitSubjectLink: 'Physics PH10005 Module 2',
+    feedsIntoCollege: 'Physics PH10005 Module 2',
+    youtubeSearchQuery: 'class 12 electrostatics gauss law electromagnetic induction',
+    order: 34,
     prerequisites: ['f_p_12_2']
+  },
+  {
+    id: 'f_p_12_4',
+    subject: 'Physics',
+    classLevel: 'Class 12',
+    title: 'Semiconductor Electronics: p-n Junction, Diodes & Energy Bands',
+    simpleAnalogy: 'Semiconductors are turnstiles allowing charge flow in one direction under external voltage.',
+    plainAnalogy: 'Semiconductors are turnstiles allowing charge flow in one direction under external voltage.',
+    whyNeeded: 'Fermi-Dirac distribution, Energy Band theory, and Hall effect in PH10005 Module 4.',
+    kiitSubjectLink: 'Physics PH10005 Module 4',
+    feedsIntoCollege: 'Physics PH10005 Module 4',
+    youtubeSearchQuery: 'class 12 semiconductor energy bands pn junction',
+    order: 35,
+    prerequisites: ['f_p_12_3']
   },
 
   // ==========================================
@@ -409,7 +539,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry CH10009',
     feedsIntoCollege: 'Chemistry CH10009',
     youtubeSearchQuery: 'class 6 states of matter separation',
-    order: 27,
+    order: 36,
     prerequisites: []
   },
   {
@@ -423,7 +553,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry CH10009',
     feedsIntoCollege: 'Chemistry CH10009',
     youtubeSearchQuery: 'class 7 acids bases salts',
-    order: 28,
+    order: 37,
     prerequisites: ['f_c_6_1']
   },
   {
@@ -437,7 +567,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry & Basic Electrical',
     feedsIntoCollege: 'Chemistry & Basic Electrical',
     youtubeSearchQuery: 'class 8 metals and non metals',
-    order: 29,
+    order: 38,
     prerequisites: ['f_c_7_1']
   },
   {
@@ -451,7 +581,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry CH10009',
     feedsIntoCollege: 'Chemistry CH10009',
     youtubeSearchQuery: 'class 9 atoms and molecules',
-    order: 30,
+    order: 39,
     prerequisites: ['f_c_8_1']
   },
   {
@@ -465,7 +595,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry CH10009',
     feedsIntoCollege: 'Chemistry CH10009',
     youtubeSearchQuery: 'class 10 carbon and its compounds',
-    order: 31,
+    order: 40,
     prerequisites: ['f_c_9_1']
   },
   {
@@ -479,7 +609,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry CH10009 Unit 1',
     feedsIntoCollege: 'Chemistry CH10009 Unit 1',
     youtubeSearchQuery: 'class 11 chemical thermodynamics',
-    order: 32,
+    order: 41,
     prerequisites: ['f_c_10_1']
   },
   {
@@ -493,7 +623,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Chemistry CH10009 Unit 2 & 3',
     feedsIntoCollege: 'Chemistry CH10009 Unit 2 & 3',
     youtubeSearchQuery: 'class 12 electrochemistry kinetics',
-    order: 33,
+    order: 42,
     prerequisites: ['f_c_11_1']
   },
 
@@ -511,7 +641,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'English Communication HS10003',
     feedsIntoCollege: 'English Communication HS10003',
     youtubeSearchQuery: 'class 6 english grammar basics',
-    order: 34,
+    order: 43,
     prerequisites: []
   },
   {
@@ -525,7 +655,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'English Communication HS10003',
     feedsIntoCollege: 'English Communication HS10003',
     youtubeSearchQuery: 'class 8 active passive voice tenses',
-    order: 35,
+    order: 44,
     prerequisites: ['f_e_6_1']
   },
   {
@@ -539,7 +669,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'English Communication HS10003',
     feedsIntoCollege: 'English Communication HS10003',
     youtubeSearchQuery: 'class 10 subject verb agreement direct indirect speech',
-    order: 36,
+    order: 45,
     prerequisites: ['f_e_8_1']
   },
   {
@@ -553,7 +683,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'English Communication Lab HS18003',
     feedsIntoCollege: 'English Communication Lab HS18003',
     youtubeSearchQuery: 'class 12 formal letter resume group discussion skills',
-    order: 37,
+    order: 46,
     prerequisites: ['f_e_10_1']
   },
 
@@ -571,7 +701,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Universal Human Values ID10003',
     feedsIntoCollege: 'Universal Human Values ID10003',
     youtubeSearchQuery: 'class 6 geography maps solar system',
-    order: 38,
+    order: 47,
     prerequisites: []
   },
   {
@@ -585,7 +715,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Universal Human Values ID10003',
     feedsIntoCollege: 'Universal Human Values ID10003',
     youtubeSearchQuery: 'class 8 indian freedom struggle democracy',
-    order: 39,
+    order: 48,
     prerequisites: ['f_gk_6_1']
   },
   {
@@ -599,7 +729,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Universal Human Values ID10003',
     feedsIntoCollege: 'Universal Human Values ID10003',
     youtubeSearchQuery: 'class 10 indian constitution fundamental rights',
-    order: 40,
+    order: 49,
     prerequisites: ['f_gk_8_1']
   },
   {
@@ -613,7 +743,7 @@ export const FOUNDATION_ZERO_TOPICS: FoundationTopic[] = [
     kiitSubjectLink: 'Universal Human Values & Placement Prep',
     feedsIntoCollege: 'Universal Human Values & Placement Prep',
     youtubeSearchQuery: 'indian governance civics current affairs placement',
-    order: 41,
+    order: 50,
     prerequisites: ['f_gk_10_1']
   }
 ];

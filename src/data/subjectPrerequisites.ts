@@ -71,7 +71,7 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
     subjectCode: 'PH10005',
     subjectName: 'Physics',
     chapterId: 'ph1_ch1',
-    chapterTitle: 'Wave Optics: Interference & Michelson Interferometer',
+    chapterTitle: 'Module 1: Damped/Forced Oscillations, Wave Optics & Michelson Interferometer',
     class6to12Prerequisites: [
       { id: 'req_ph1_1', label: 'Class 6 Light & Shadows Basics', classLevel: 'Class 6' },
       { id: 'req_ph1_2', label: 'Class 10 Light Reflection & Refraction Rules', classLevel: 'Class 10' },
@@ -80,11 +80,77 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
     ],
     suggestions: [
       'Revise constructive vs destructive interference condition (Path difference = n*lambda vs (2n+1)*lambda/2).',
-      'Draw ray diagram for Michelson Interferometer beam splitter.'
+      'Draw ray diagram for Michelson Interferometer beam splitter and mirror paths.',
+      'Remember Newtons Rings dark ring diameter Dn^2 = 4*n*lambda*R.'
     ],
     newKnowledgeTopics: [
-      { id: 'kn_ph1_1', label: 'Newtons Rings Fringe Diameter Formula', category: 'Interference' },
-      { id: 'kn_ph1_2', label: 'Michelson Interferometer Distance Measurement', category: 'Optical Instruments' }
+      { id: 'kn_ph1_1', label: 'Damped & Forced Harmonic Oscillations (Q-Factor & Resonance)', category: 'Oscillations' },
+      { id: 'kn_ph1_2', label: 'Newtons Rings Fringe Diameter Formula', category: 'Interference' },
+      { id: 'kn_ph1_3', label: 'Michelson Interferometer Wavelength Measurement', category: 'Optical Instruments' }
+    ]
+  },
+  {
+    subjectCode: 'PH10005',
+    subjectName: 'Physics',
+    chapterId: 'ph1_ch3',
+    chapterTitle: 'Module 2: Electromagnetic Theory: Maxwell Equations & EM Waves',
+    class6to12Prerequisites: [
+      { id: 'req_ph2_1', label: 'Class 11 Vector Algebra (Dot & Cross Products)', classLevel: 'Class 11' },
+      { id: 'req_ph2_2', label: 'Class 12 Electrostatics (Gauss Law & Electric Flux)', classLevel: 'Class 12' },
+      { id: 'req_ph2_3', label: 'Class 12 Magnetism & Ampere Circuital Law', classLevel: 'Class 12' },
+      { id: 'req_ph2_4', label: 'Class 12 Electromagnetic Induction (Faraday Law)', classLevel: 'Class 12' }
+    ],
+    suggestions: [
+      'Understand physical meaning of Divergence (outflow) and Curl (rotation).',
+      'Remember Displacement Current Jd = epsilon0 * dE/dt added by Maxwell to Ampere law.',
+      'Poynting Vector S = E x H gives direction and power flow rate of EM waves in W/m^2.'
+    ],
+    newKnowledgeTopics: [
+      { id: 'kn_ph2_1', label: 'Vector Differential Calculus (div, grad, curl)', category: 'Vector Calculus' },
+      { id: 'kn_ph2_2', label: '4 Maxwell Equations in Differential & Integral Forms', category: 'Electrodynamics' },
+      { id: 'kn_ph2_3', label: 'Electromagnetic Wave Velocity (c = 1/sqrt(mu0*epsilon0))', category: 'EM Waves' }
+    ]
+  },
+  {
+    subjectCode: 'PH10005',
+    subjectName: 'Physics',
+    chapterId: 'ph1_ch4',
+    chapterTitle: 'Module 3: Quantum Mechanics & Schrodinger Wave Equations',
+    class6to12Prerequisites: [
+      { id: 'req_ph3_1', label: 'Class 12 Photoelectric Effect & Einstein Equation', classLevel: 'Class 12' },
+      { id: 'req_ph3_2', label: 'Class 12 De Broglie Matter Waves (lambda = h/p)', classLevel: 'Class 12' },
+      { id: 'req_ph3_3', label: 'Class 12 Bohr Atomic Model & Quantized Energy Levels', classLevel: 'Class 12' }
+    ],
+    suggestions: [
+      'Master Heisenberg Uncertainty Principle: delta_x * delta_p >= hbar/2.',
+      'Remember Born Postulate: |psi(x)|^2 is probability density of finding particle at x.',
+      'For 1D Infinite Box: En = n^2 * h^2 / (8 * m * L^2) and psi_n(x) = sqrt(2/L)*sin(n*pi*x/L).'
+    ],
+    newKnowledgeTopics: [
+      { id: 'kn_ph3_1', label: 'Phase Velocity (vp) vs Group Velocity (vg)', category: 'Quantum Optics' },
+      { id: 'kn_ph3_2', label: 'Time-Independent 1D Schrodinger Wave Equation', category: 'Quantum Mechanics' },
+      { id: 'kn_ph3_3', label: 'Particle in 1D Infinite Potential Box', category: 'Bound States' }
+    ]
+  },
+  {
+    subjectCode: 'PH10005',
+    subjectName: 'Physics',
+    chapterId: 'ph1_ch5',
+    chapterTitle: 'Module 4 & 5: Lasers, Optical Fibers & Semiconductor Physics',
+    class6to12Prerequisites: [
+      { id: 'req_ph4_1', label: 'Class 10 Total Internal Reflection & Critical Angle', classLevel: 'Class 10' },
+      { id: 'req_ph4_2', label: 'Class 12 Semiconductor Energy Bands (Valence & Conduction Bands)', classLevel: 'Class 12' },
+      { id: 'req_ph4_3', label: 'Class 12 Atomic Energy Levels & Photon Emission', classLevel: 'Class 12' }
+    ],
+    suggestions: [
+      'Remember Laser requirements: Stimulated Emission, Population Inversion, Optical Resonator.',
+      'Fiber Optic Numerical Aperture NA = sqrt(n1^2 - n2^2) = sin(acceptance angle).',
+      'Hall Effect measures carrier concentration n and charge sign via transverse voltage V_H.'
+    ],
+    newKnowledgeTopics: [
+      { id: 'kn_ph4_1', label: 'Einstein A and B Coefficients for Stimulated Emission', category: 'Laser Physics' },
+      { id: 'kn_ph4_2', label: 'Optical Fiber Acceptance Angle & Attenuation (dB/km)', category: 'Fiber Optics' },
+      { id: 'kn_ph4_3', label: 'Fermi-Dirac Distribution & Hall Effect Transverse Voltage', category: 'Solid State Physics' }
     ]
   },
 
@@ -93,7 +159,7 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
     subjectCode: 'EE10002',
     subjectName: 'Basic Electrical Engineering',
     chapterId: 'ee1_ch1',
-    chapterTitle: 'DC Circuits: KVL, KCL, Nodal/Mesh & Network Theorems',
+    chapterTitle: 'Module 1: DC Circuits: KVL, KCL, Nodal/Mesh & Network Theorems',
     class6to12Prerequisites: [
       { id: 'req_ee1_1', label: 'Class 7 Electric Current & Battery Circuits', classLevel: 'Class 7' },
       { id: 'req_ee1_2', label: 'Class 8 Linear Equations in 2 Variables (Simultaneous Equations)', classLevel: 'Class 8-9' },
@@ -117,7 +183,7 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
     subjectCode: 'EE10002',
     subjectName: 'Basic Electrical Engineering',
     chapterId: 'ee1_ch2',
-    chapterTitle: 'AC Circuits, 3-Phase Systems & Magnetic Circuits',
+    chapterTitle: 'Module 2 & 3: Single-Phase AC Circuits, Complex Power & 3-Phase Systems',
     class6to12Prerequisites: [
       { id: 'req_ee1_ac1', label: 'Class 11 Complex Numbers (a + jb = r∠θ)', classLevel: 'Class 11' },
       { id: 'req_ee1_ac2', label: 'Class 12 AC Alternating Current (RMS, Peak Values & Phasors)', classLevel: 'Class 12' },
@@ -128,13 +194,36 @@ export const SUBJECT_PREREQUISITE_MAP: SubjectPrerequisiteData[] = [
       'Remember Star connection: V_Line = √3 * V_Phase, I_Line = I_Phase.',
       'Remember Delta connection: V_Line = V_Phase, I_Line = √3 * I_Phase.',
       'In Series RL, current lags voltage by θ; in Series RC, current leads voltage by θ.',
-      'Magnetic reluctance S = l / (a * μ0 * μr) is analogous to electrical resistance R = l / (a * σ).'
+      'Active Power P = V*I*cos(θ) (Watts), Reactive Power Q = V*I*sin(θ) (VAR), Apparent Power S = V*I (VA).'
     ],
     newKnowledgeTopics: [
       { id: 'kn_ee1_ac1', label: 'Complex Impedance (Z = R + jX) & Power Factor (cos θ)', category: 'AC Circuits' },
       { id: 'kn_ee1_ac2', label: 'Active (P), Reactive (Q) & Apparent Power (S = P + jQ)', category: 'Complex Power' },
       { id: 'kn_ee1_3p1', label: '3-Phase Star (Y) vs Delta (Δ) Balanced Systems', category: '3-Phase Power' },
-      { id: 'kn_ee1_mag2', label: 'B-H Magnetisation Curve & Hysteresis Loss Loop', category: 'Magnetic Circuits' }
+      { id: 'kn_ee1_3p2', label: '2-Wattmeter Method for 3-Phase Power Measurement', category: 'Power Measurement' }
+    ]
+  },
+  {
+    subjectCode: 'EE10002',
+    subjectName: 'Basic Electrical Engineering',
+    chapterId: 'ee1_ch4',
+    chapterTitle: 'Module 4 & 5: Magnetic Circuits, Transformers, Electrical Machines & Protection',
+    class6to12Prerequisites: [
+      { id: 'req_ee1_m1', label: 'Class 8 Magnetic Field & Solenoid Basics', classLevel: 'Class 8' },
+      { id: 'req_ee1_m2', label: 'Class 12 Faraday Law of Electromagnetic Induction', classLevel: 'Class 12' },
+      { id: 'req_ee1_m3', label: 'Class 12 Lenz Law & Induced EMF Direction', classLevel: 'Class 12' }
+    ],
+    suggestions: [
+      'Magnetic reluctance S = l / (A * mu0 * mur) is analogous to electrical resistance R = l / (A * sigma).',
+      'Transformer EMF equation: E = 4.44 * f * N * Phi_m.',
+      'Single-phase transformer max efficiency occurs when Variable Copper Loss = Constant Iron Loss (x^2 * Pcu = Pi).',
+      'Induction Motor Synchronous Speed Ns = 120*f / P and Slip s = (Ns - N) / Ns.'
+    ],
+    newKnowledgeTopics: [
+      { id: 'kn_ee1_mag2', label: 'MMF (NI), Reluctance & B-H Hysteresis Loss Loop', category: 'Magnetic Circuits' },
+      { id: 'kn_ee1_tr1', label: 'Transformer OC & SC Tests, Equivalent Circuit & Efficiency', category: 'Transformers' },
+      { id: 'kn_ee1_em1', label: 'DC Machine Armature EMF & 3-Phase Induction Motor RMF/Slip', category: 'Electrical Machines' },
+      { id: 'kn_ee1_st1', label: 'Electrical Safety: Earthing, Fuses, MCB & ELCB Protection', category: 'Electrical Safety' }
     ]
   },
 
